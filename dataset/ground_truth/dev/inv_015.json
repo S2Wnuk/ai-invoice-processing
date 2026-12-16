@@ -1,0 +1,65 @@
+{
+  "document_number": "2026/10/0057",
+  "issue_date": "2026-10-27",
+  "sale_date": "2026-10-27",
+  "due_date": "2026-11-10",
+  "currency": "PLN",
+  "seller": {
+    "name": "Brzask Szkolenia sp. z o.o.",
+    "tax_id": "9462179216"
+  },
+  "buyer": {
+    "name": "Sokolnik Serwis S.A.",
+    "tax_id": "6198460137"
+  },
+  "line_items": [
+    {
+      "description": "Krzesło biurowe ergonomiczne",
+      "quantity": 2,
+      "unit_net": 592.63,
+      "vat_rate": 23,
+      "line_net": 1185.26,
+      "line_vat": 272.61,
+      "line_gross": 1457.87
+    },
+    {
+      "description": "Usługa sprzątania biura",
+      "quantity": 1,
+      "unit_net": 2634.74,
+      "vat_rate": 23,
+      "line_net": 2634.74,
+      "line_vat": 605.99,
+      "line_gross": 3240.73
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 3,
+      "unit_net": 1815.21,
+      "vat_rate": 23,
+      "line_net": 5445.63,
+      "line_vat": 1252.49,
+      "line_gross": 6698.12
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 1,
+      "unit_net": 27.43,
+      "vat_rate": 23,
+      "line_net": 27.43,
+      "line_vat": 6.31,
+      "line_gross": 33.74
+    },
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 34.86,
+      "unit_net": 4.99,
+      "vat_rate": 23,
+      "line_net": 173.95,
+      "line_vat": 40.01,
+      "line_gross": 213.96
+    }
+  ],
+  "net_total": 9467.01,
+  "vat_total": 2177.41,
+  "gross_total": 11644.42
+}

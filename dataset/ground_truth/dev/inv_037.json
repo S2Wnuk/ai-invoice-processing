@@ -1,0 +1,29 @@
+{
+  "document_number": "F-069/26",
+  "issue_date": "2026-08-12",
+  "sale_date": "2026-07-23",
+  "due_date": "2026-08-19",
+  "currency": "PLN",
+  "seller": {
+    "name": "Kalina Elektro sp. z o.o.",
+    "tax_id": "4201932126"
+  },
+  "buyer": {
+    "name": "Dębina Transport sp. z o.o.",
+    "tax_id": "2076752061"
+  },
+  "line_items": [
+    {
+      "description": "Transport międzynarodowy – całopojazdowy",
+      "quantity": 2,
+      "unit_net": 3543.26,
+      "vat_rate": 0,
+      "line_net": 7086.52,
+      "line_vat": 0.0,
+      "line_gross": 7086.52
+    }
+  ],
+  "net_total": 7086.52,
+  "vat_total": 0.0,
+  "gross_total": 7086.52
+}

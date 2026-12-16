@@ -1,0 +1,74 @@
+{
+  "document_number": "F-043/26",
+  "issue_date": "2026-04-19",
+  "sale_date": "2026-04-19",
+  "due_date": "2026-05-19",
+  "currency": "PLN",
+  "seller": {
+    "name": "Szafir Serwis sp. z o.o.",
+    "tax_id": "7500301777"
+  },
+  "buyer": {
+    "name": "Torfowisko Media sp. z o.o.",
+    "tax_id": "1748722204"
+  },
+  "line_items": [
+    {
+      "description": "Usługa doradcza – konsultacje",
+      "quantity": 2.5,
+      "unit_net": 334.9,
+      "vat_rate": 23,
+      "line_net": 837.25,
+      "line_vat": 192.57,
+      "line_gross": 1029.82
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 2,
+      "unit_net": 825.27,
+      "vat_rate": 23,
+      "line_net": 1650.54,
+      "line_vat": 379.62,
+      "line_gross": 2030.16
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 2,
+      "unit_net": 358.7,
+      "vat_rate": 23,
+      "line_net": 717.4,
+      "line_vat": 165.0,
+      "line_gross": 882.4
+    },
+    {
+      "description": "Toner do drukarki laserowej",
+      "quantity": 12,
+      "unit_net": 334.87,
+      "vat_rate": 23,
+      "line_net": 4018.44,
+      "line_vat": 924.24,
+      "line_gross": 4942.68
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 1598.01,
+      "vat_rate": 23,
+      "line_net": 1598.01,
+      "line_vat": 367.54,
+      "line_gross": 1965.55
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 2,
+      "unit_net": 3029.54,
+      "vat_rate": 23,
+      "line_net": 6059.08,
+      "line_vat": 1393.59,
+      "line_gross": 7452.67
+    }
+  ],
+  "net_total": 14880.72,
+  "vat_total": 3422.56,
+  "gross_total": 18303.28
+}

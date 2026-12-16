@@ -1,0 +1,53 @@
+inv_012.pdf | qwen3:8b | 23.5s | tokeny in/out: 900/497
+zgodne pola: 31/33
+  line_items.0.description: model='Catering – zestaw lunchowy 10 os.'  gt='Catering – zestaw lunchowy'
+  line_items.1.description: model='Catering – przerwa kawowa 20 os.'  gt='Catering – przerwa kawowa'
+inv_018.pdf | qwen3:8b | 22.4s | tokeny in/out: 889/497
+zgodne pola: 31/33
+  buyer.tax_id: model='698-750-95-97'  gt='6987509597'
+  seller.tax_id: model='6987509597'  gt=None
+inv_021.pdf | qwen3:8b | 28.2s | tokeny in/out: 1004/619
+zgodne pola: 24/40
+  line_items.0.unit_net: model=394  gt=394.87
+  line_items.1.description: model='Olej napędowy ON 212,72 l'  gt='Olej napędowy ON'
+  line_items.1.quantity: model=5.82  gt=212.72
+  line_items.1.unit_net: model=2039.63  gt=5.82
+  line_items.2.description: model='Usługa sprzątania biura 3 mies.'  gt='Usługa sprzątania biura'
+  line_items.2.line_gross: model=1522.78  gt=7526.23
+  line_items.2.line_net: model=1407.34  gt=6118.89
+  line_items.2.line_vat: model=7526.23  gt=1407.34
+  line_items.2.quantity: model=2039.63  gt=3
+  line_items.2.unit_net: model=6118.89  gt=2039.63
+  line_items.3.description: model='Montaż instalacji elektrycznej 2 usł.'  gt='Montaż instalacji elektrycznej'
+  line_items.3.line_gross: model=1522.78  gt=8543.04
+  line_items.3.line_net: model=1597.48  gt=6945.56
+  line_items.3.line_vat: model=8543.04  gt=1597.48
+  line_items.3.quantity: model=3472.78  gt=2
+  line_items.3.unit_net: model=6945.56  gt=3472.78
+inv_022.pdf | qwen3:8b | 27.5s | tokeny in/out: 977/597
+zgodne pola: 40/40
+inv_025.pdf | qwen3:8b | 45.7s | tokeny in/out: 1102/796
+zgodne pola: 42/54
+  gross_total: model=13916.33  gt=18767.26
+  line_items.1.description: model='Usługa noclegowa – pokój 1- os.'  gt='Usługa noclegowa – pokój 1-os.'
+  line_items.2.description: model='Usługa sprzątania biura 2 mies.'  gt='Usługa sprzątania biura'
+  line_items.2.quantity: model=1  gt=2
+  line_items.4.description: model='Transport krajowy – paleta EUR 2 usł.'  gt='Transport krajowy – paleta EUR'
+  line_items.5.description: model='Olej napędowy ON 246,57 l'  gt='Olej napędowy ON'
+  line_items.5.line_net: model=383.93  gt=1669.28
+  line_items.5.line_vat: model=106.95  gt=383.93
+  line_items.5.quantity: model=6.77  gt=246.57
+  line_items.5.unit_net: model=1669.28  gt=6.77
+  net_total: model=11314.1  gt=15805.7
+  vat_total: model=2602.23  gt=2961.56
+inv_031.pdf | qwen3:8b | 26.4s | tokeny in/out: 798/380
+zgodne pola: 26/26
+inv_034.pdf | qwen3:8b | 57.6s | tokeny in/out: 1144/870
+zgodne pola: 61/61
+inv_038.pdf | qwen3:8b | 31.4s | tokeny in/out: 878/471
+zgodne pola: 28/33
+  line_items.0.unit_net: model=None  gt=23.5
+  line_items.1.unit_net: model=None  gt=159.66
+  line_items.2.description: model='Olej napędowy ON 212,64 l'  gt='Olej napędowy ON'
+  line_items.2.quantity: model=6.39  gt=212.64
+  line_items.2.unit_net: model=None  gt=6.39

@@ -1,0 +1,47 @@
+{
+  "document_number": "FV/43/09/2026",
+  "issue_date": "2026-09-29",
+  "sale_date": "2026-09-29",
+  "due_date": "2026-10-13",
+  "currency": "PLN",
+  "seller": {
+    "name": "Nadbrzeże Systemy IT sp. z o.o.",
+    "tax_id": null
+  },
+  "buyer": {
+    "name": "Topaz Serwis sp.j.",
+    "tax_id": "6987509597"
+  },
+  "line_items": [
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 386.53,
+      "unit_net": 5.81,
+      "vat_rate": 23,
+      "line_net": 2245.74,
+      "line_vat": 516.52,
+      "line_gross": 2762.26
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 1,
+      "unit_net": 1683.87,
+      "vat_rate": 23,
+      "line_net": 1683.87,
+      "line_vat": 387.29,
+      "line_gross": 2071.16
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 1,
+      "unit_net": 10717.19,
+      "vat_rate": 23,
+      "line_net": 10717.19,
+      "line_vat": 2464.95,
+      "line_gross": 13182.14
+    }
+  ],
+  "net_total": 14646.8,
+  "vat_total": 3368.76,
+  "gross_total": 18015.56
+}

@@ -1,0 +1,47 @@
+{
+  "document_number": null,
+  "issue_date": "2026-03-22",
+  "sale_date": "2026-03-22",
+  "due_date": "2026-04-12",
+  "currency": "PLN",
+  "seller": {
+    "name": "Cyprys Catering sp. z o.o.",
+    "tax_id": "3477642290"
+  },
+  "buyer": {
+    "name": "Krokus Meble Biurowe sp.j.",
+    "tax_id": "7776208600"
+  },
+  "line_items": [
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 10,
+      "unit_net": 23.5,
+      "vat_rate": 23,
+      "line_net": 235.0,
+      "line_vat": 54.05,
+      "line_gross": 289.05
+    },
+    {
+      "description": "Toner do drukarki laserowej",
+      "quantity": 5,
+      "unit_net": 159.66,
+      "vat_rate": 23,
+      "line_net": 798.3,
+      "line_vat": 183.61,
+      "line_gross": 981.91
+    },
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 212.64,
+      "unit_net": 6.39,
+      "vat_rate": 23,
+      "line_net": 1358.77,
+      "line_vat": 312.52,
+      "line_gross": 1671.29
+    }
+  ],
+  "net_total": 2392.07,
+  "vat_total": 550.18,
+  "gross_total": 2942.25
+}

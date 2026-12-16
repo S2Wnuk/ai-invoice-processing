@@ -1,0 +1,29 @@
+{
+  "document_number": "FV/68/05/2026",
+  "issue_date": "2026-05-05",
+  "sale_date": "2026-04-30",
+  "due_date": "2026-05-12",
+  "currency": "PLN",
+  "seller": {
+    "name": "Dębina Serwis S.A.",
+    "tax_id": "8933818892"
+  },
+  "buyer": {
+    "name": "Kormoran Meble Biurowe sp.k.",
+    "tax_id": "6722679665"
+  },
+  "line_items": [
+    {
+      "description": "Książka – podręcznik branżowy",
+      "quantity": 5,
+      "unit_net": 72.89,
+      "vat_rate": 5,
+      "line_net": 364.45,
+      "line_vat": 18.22,
+      "line_gross": 382.67
+    }
+  ],
+  "net_total": 364.45,
+  "vat_total": 18.22,
+  "gross_total": 382.67
+}

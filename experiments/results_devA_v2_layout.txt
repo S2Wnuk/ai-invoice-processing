@@ -1,0 +1,23 @@
+inv_012.pdf | qwen3:8b | 33.0s | tokeny in/out: 977/487
+zgodne pola: 32/33
+  line_items.0.description: model='Catering – lunchowy'  gt='Catering – zestaw lunchowy'
+inv_018.pdf | qwen3:8b | 33.6s | tokeny in/out: 963/488
+zgodne pola: 31/33
+  line_items.2.unit_net: model=10  gt=10717.19
+  seller.tax_id: model='98765432101'  gt=None
+inv_021.pdf | qwen3:8b | 42.5s | tokeny in/out: 1095/594
+zgodne pola: 40/40
+inv_022.pdf | qwen3:8b | 41.7s | tokeny in/out: 1065/593
+zgodne pola: 40/40
+inv_025.pdf | qwen3:8b | 55.6s | tokeny in/out: 1214/776
+zgodne pola: 51/54
+  line_items.0.description: model='Papier ksero A4 80 g, ryza'  gt='Papier ksero A4 80 g, ryza 500 ark.'
+  line_items.1.description: model='Usługa noclegowa – pokój 1- os.'  gt='Usługa noclegowa – pokój 1-os.'
+  net_total: model=11314.1  gt=15805.7
+inv_031.pdf | qwen3:8b | 27.4s | tokeny in/out: 866/380
+zgodne pola: 26/26
+inv_034.pdf | qwen3:8b | 62.5s | tokeny in/out: 1264/870
+zgodne pola: 61/61
+inv_038.pdf | qwen3:8b | 34.2s | tokeny in/out: 955/470
+zgodne pola: 32/33
+  line_items.0.description: model='Papier ksero A4 80 g, ryza'  gt='Papier ksero A4 80 g, ryza 500 ark.'

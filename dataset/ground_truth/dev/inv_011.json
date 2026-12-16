@@ -1,0 +1,65 @@
+{
+  "document_number": "2026/09/0051",
+  "issue_date": "2026-09-06",
+  "sale_date": "2026-09-06",
+  "due_date": "2026-09-27",
+  "currency": "PLN",
+  "seller": {
+    "name": "Jarzębina Meble Biurowe sp. z o.o.",
+    "tax_id": "8561011005"
+  },
+  "buyer": {
+    "name": "Wydma Software House S.A.",
+    "tax_id": "5201724960"
+  },
+  "line_items": [
+    {
+      "description": "Toner do drukarki laserowej",
+      "quantity": 3,
+      "unit_net": 378.77,
+      "vat_rate": 23,
+      "line_net": 1136.31,
+      "line_vat": 261.35,
+      "line_gross": 1397.66
+    },
+    {
+      "description": "Laptop 14\" 16 GB RAM, 512 GB SSD",
+      "quantity": 2,
+      "unit_net": 4821.96,
+      "vat_rate": 23,
+      "line_net": 9643.92,
+      "line_vat": 2218.1,
+      "line_gross": 11862.02
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 20,
+      "unit_net": 27.32,
+      "vat_rate": 23,
+      "line_net": 546.4,
+      "line_vat": 125.67,
+      "line_gross": 672.07
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 1,
+      "unit_net": 9863.05,
+      "vat_rate": 23,
+      "line_net": 9863.05,
+      "line_vat": 2268.5,
+      "line_gross": 12131.55
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 1,
+      "unit_net": 8710.45,
+      "vat_rate": 23,
+      "line_net": 8710.45,
+      "line_vat": 2003.4,
+      "line_gross": 10713.85
+    }
+  ],
+  "net_total": 21189.68,
+  "vat_total": 4873.62,
+  "gross_total": 26063.3
+}

@@ -1,0 +1,47 @@
+{
+  "document_number": "F-027/26",
+  "issue_date": "2026-10-19",
+  "sale_date": "2026-10-19",
+  "due_date": "2026-10-26",
+  "currency": "PLN",
+  "seller": {
+    "name": "Halny Systemy IT sp. z o.o.",
+    "tax_id": "6034295158"
+  },
+  "buyer": {
+    "name": "Wrzos Szkolenia sp.j.",
+    "tax_id": "9747353105"
+  },
+  "line_items": [
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 1,
+      "unit_net": 23.17,
+      "vat_rate": 23,
+      "line_net": 23.17,
+      "line_vat": 5.33,
+      "line_gross": 28.5
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 1,
+      "unit_net": 9387.07,
+      "vat_rate": 23,
+      "line_net": 9387.07,
+      "line_vat": 2159.03,
+      "line_gross": 11546.1
+    },
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 1,
+      "unit_net": 618.91,
+      "vat_rate": 23,
+      "line_net": 618.91,
+      "line_vat": 142.35,
+      "line_gross": 761.26
+    }
+  ],
+  "net_total": 10029.15,
+  "vat_total": 2306.71,
+  "gross_total": 12335.86
+}

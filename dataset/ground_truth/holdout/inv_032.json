@@ -1,0 +1,56 @@
+{
+  "document_number": "2026/06/0072",
+  "issue_date": "2026-06-18",
+  "sale_date": "2026-06-13",
+  "due_date": "2026-07-02",
+  "currency": "PLN",
+  "seller": {
+    "name": "Cyprys Meble Biurowe sp.j.",
+    "tax_id": "2401579133"
+  },
+  "buyer": {
+    "name": "Topaz Elektro sp. z o.o.",
+    "tax_id": "9460055622"
+  },
+  "line_items": [
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 158.74,
+      "unit_net": 3.63,
+      "vat_rate": 23,
+      "line_net": 576.23,
+      "line_vat": 132.53,
+      "line_gross": 708.76
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 1,
+      "unit_net": 2142.66,
+      "vat_rate": 23,
+      "line_net": 2142.66,
+      "line_vat": 492.81,
+      "line_gross": 2635.47
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 1583.02,
+      "vat_rate": 23,
+      "line_net": 1583.02,
+      "line_vat": 364.09,
+      "line_gross": 1947.11
+    },
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 1,
+      "unit_net": 300.72,
+      "vat_rate": 23,
+      "line_net": 300.72,
+      "line_vat": 69.17,
+      "line_gross": 369.89
+    }
+  ],
+  "net_total": 4602.63,
+  "vat_total": 1058.6,
+  "gross_total": 5661.23
+}

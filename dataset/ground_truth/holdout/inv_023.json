@@ -1,0 +1,38 @@
+{
+  "document_number": "2026/09/0064",
+  "issue_date": "2026-09-05",
+  "sale_date": "2026-09-05",
+  "due_date": "2026-09-19",
+  "currency": "PLN",
+  "seller": {
+    "name": "Szafir Doradztwo sp.k.",
+    "tax_id": "4723570656"
+  },
+  "buyer": {
+    "name": "Sokolnik Meble Biurowe sp. z o.o.",
+    "tax_id": "5511032854"
+  },
+  "line_items": [
+    {
+      "description": "Krzesło biurowe ergonomiczne",
+      "quantity": 2,
+      "unit_net": 1389.58,
+      "vat_rate": 23,
+      "line_net": 2779.16,
+      "line_vat": 639.21,
+      "line_gross": 3418.37
+    },
+    {
+      "description": "Toner do drukarki laserowej",
+      "quantity": 20,
+      "unit_net": 157.42,
+      "vat_rate": 23,
+      "line_net": 3148.4,
+      "line_vat": 724.13,
+      "line_gross": 3872.53
+    }
+  ],
+  "net_total": 5927.56,
+  "vat_total": 1363.34,
+  "gross_total": 7290.9
+}

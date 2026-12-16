@@ -1,0 +1,65 @@
+{
+  "document_number": "2026/07/0059",
+  "issue_date": "2026-07-09",
+  "sale_date": "2026-07-09",
+  "due_date": "2026-07-23",
+  "currency": "PLN",
+  "seller": {
+    "name": "Sokolnik Budownictwo sp. z o.o.",
+    "tax_id": "7188043183"
+  },
+  "buyer": {
+    "name": "Granitex Serwis sp.j.",
+    "tax_id": "2801706093"
+  },
+  "line_items": [
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 1,
+      "unit_net": 10934.36,
+      "vat_rate": 23,
+      "line_net": 10934.36,
+      "line_vat": 2514.9,
+      "line_gross": 13449.26
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 2,
+      "unit_net": 3560.13,
+      "vat_rate": 23,
+      "line_net": 7120.26,
+      "line_vat": 1637.66,
+      "line_gross": 8757.92
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 1,
+      "unit_net": 765.05,
+      "vat_rate": 23,
+      "line_net": 765.05,
+      "line_vat": 175.96,
+      "line_gross": 941.01
+    },
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 50,
+      "unit_net": 132.76,
+      "vat_rate": 23,
+      "line_net": 6638.0,
+      "line_vat": 1526.74,
+      "line_gross": 8164.74
+    },
+    {
+      "description": "Laptop 14\" 16 GB RAM, 512 GB SSD",
+      "quantity": 3,
+      "unit_net": 5039.42,
+      "vat_rate": 23,
+      "line_net": 15118.26,
+      "line_vat": 3477.2,
+      "line_gross": 18595.46
+    }
+  ],
+  "net_total": 40575.93,
+  "vat_total": 9332.46,
+  "gross_total": 49908.39
+}

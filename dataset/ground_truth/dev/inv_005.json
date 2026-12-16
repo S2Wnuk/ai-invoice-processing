@@ -1,0 +1,47 @@
+{
+  "document_number": "F-016/26",
+  "issue_date": "2026-03-19",
+  "sale_date": "2026-03-06",
+  "due_date": "2026-04-02",
+  "currency": "PLN",
+  "seller": {
+    "name": "Cyprys Software House sp. z o.o.",
+    "tax_id": "3769904638"
+  },
+  "buyer": {
+    "name": "Dębina Transport S.A.",
+    "tax_id": "7588430185"
+  },
+  "line_items": [
+    {
+      "description": "Laptop 14\" 16 GB RAM, 512 GB SSD",
+      "quantity": 3,
+      "unit_net": 3783.86,
+      "vat_rate": 23,
+      "line_net": 11351.58,
+      "line_vat": 2610.86,
+      "line_gross": 13962.44
+    },
+    {
+      "description": "Licencja oprogramowania – 12 mies.",
+      "quantity": 3,
+      "unit_net": 1087.64,
+      "vat_rate": 23,
+      "line_net": 3262.92,
+      "line_vat": 750.47,
+      "line_gross": 4013.39
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 5,
+      "unit_net": 23.35,
+      "vat_rate": 23,
+      "line_net": 116.75,
+      "line_vat": 26.85,
+      "line_gross": 143.6
+    }
+  ],
+  "net_total": 14731.25,
+  "vat_total": 3388.18,
+  "gross_total": 18119.43
+}

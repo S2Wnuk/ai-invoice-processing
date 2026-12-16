@@ -1,0 +1,38 @@
+{
+  "document_number": "2026/04/0067",
+  "issue_date": "2026-04-21",
+  "sale_date": "2026-04-21",
+  "due_date": "2026-05-12",
+  "currency": "PLN",
+  "seller": {
+    "name": "Nadbrzeże Doradztwo sp. z o.o.",
+    "tax_id": "4878785541"
+  },
+  "buyer": {
+    "name": "Halny Meble Biurowe sp.k.",
+    "tax_id": "7378732106"
+  },
+  "line_items": [
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 20,
+      "unit_net": 282.21,
+      "vat_rate": 23,
+      "line_net": 5644.2,
+      "line_vat": 1298.17,
+      "line_gross": 6942.37
+    },
+    {
+      "description": "Usługa doradcza – konsultacje",
+      "quantity": 12.5,
+      "unit_net": 176.06,
+      "vat_rate": 23,
+      "line_net": 2200.75,
+      "line_vat": 506.17,
+      "line_gross": 2706.92
+    }
+  ],
+  "net_total": 7844.95,
+  "vat_total": 1804.34,
+  "gross_total": 9649.29
+}

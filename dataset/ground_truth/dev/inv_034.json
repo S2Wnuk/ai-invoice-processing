@@ -1,0 +1,83 @@
+{
+  "document_number": "FV/83/09/2026",
+  "issue_date": "2026-09-21",
+  "sale_date": "2026-09-21",
+  "due_date": "2026-10-05",
+  "currency": "PLN",
+  "seller": {
+    "name": "Orlik Elektro sp. z o.o.",
+    "tax_id": "7005925114"
+  },
+  "buyer": {
+    "name": "Kalina Logistyka sp. z o.o.",
+    "tax_id": "9711475742"
+  },
+  "line_items": [
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 314.26,
+      "unit_net": 6.93,
+      "vat_rate": 23,
+      "line_net": 2177.82,
+      "line_vat": 500.9,
+      "line_gross": 2678.72
+    },
+    {
+      "description": "Catering – przerwa kawowa",
+      "quantity": 1,
+      "unit_net": 43.51,
+      "vat_rate": 8,
+      "line_net": 43.51,
+      "line_vat": 3.48,
+      "line_gross": 46.99
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 2,
+      "unit_net": 6284.01,
+      "vat_rate": 23,
+      "line_net": 12568.02,
+      "line_vat": 2890.64,
+      "line_gross": 15458.66
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 2,
+      "unit_net": 6330.85,
+      "vat_rate": 23,
+      "line_net": 12661.7,
+      "line_vat": 2912.19,
+      "line_gross": 15573.89
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 3,
+      "unit_net": 1641.6,
+      "vat_rate": 23,
+      "line_net": 4924.8,
+      "line_vat": 1132.7,
+      "line_gross": 6057.5
+    },
+    {
+      "description": "Usługa sprzątania biura",
+      "quantity": 1,
+      "unit_net": 1567.67,
+      "vat_rate": 23,
+      "line_net": 1567.67,
+      "line_vat": 360.56,
+      "line_gross": 1928.23
+    },
+    {
+      "description": "Usługa doradcza – konsultacje",
+      "quantity": 3.25,
+      "unit_net": 264.77,
+      "vat_rate": 23,
+      "line_net": 860.5,
+      "line_vat": 197.92,
+      "line_gross": 1058.42
+    }
+  ],
+  "net_total": 34804.02,
+  "vat_total": 7998.39,
+  "gross_total": 42802.41
+}

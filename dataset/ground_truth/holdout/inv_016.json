@@ -1,0 +1,56 @@
+{
+  "document_number": "FV/38/09/2026",
+  "issue_date": "2026-09-15",
+  "sale_date": "2026-09-15",
+  "due_date": "2026-09-29",
+  "currency": "PLN",
+  "seller": {
+    "name": "Wydma Logistyka sp.k.",
+    "tax_id": "8784718351"
+  },
+  "buyer": {
+    "name": "Modrzew Facility Services sp. z o.o.",
+    "tax_id": "4991833908"
+  },
+  "line_items": [
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 232.53,
+      "unit_net": 6.85,
+      "vat_rate": 23,
+      "line_net": 1592.83,
+      "line_vat": 366.35,
+      "line_gross": 1959.18
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 1,
+      "unit_net": 6206.34,
+      "vat_rate": 23,
+      "line_net": 6206.34,
+      "line_vat": 1427.46,
+      "line_gross": 7633.8
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 1670.65,
+      "vat_rate": 23,
+      "line_net": 1670.65,
+      "line_vat": 384.25,
+      "line_gross": 2054.9
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 2,
+      "unit_net": 909.82,
+      "vat_rate": 23,
+      "line_net": 1819.64,
+      "line_vat": 418.52,
+      "line_gross": 2238.16
+    }
+  ],
+  "net_total": 11289.46,
+  "vat_total": 2596.58,
+  "gross_total": 13886.04
+}

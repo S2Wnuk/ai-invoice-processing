@@ -1,0 +1,92 @@
+{
+  "document_number": "2026/05/0041",
+  "issue_date": "2026-05-05",
+  "sale_date": "2026-05-05",
+  "due_date": "2026-05-19",
+  "currency": "PLN",
+  "seller": {
+    "name": "Halny Budownictwo sp.k.",
+    "tax_id": "6680664675"
+  },
+  "buyer": {
+    "name": "Wrzos Meble Biurowe sp. z o.o.",
+    "tax_id": "3532355627"
+  },
+  "line_items": [
+    {
+      "description": "Usługa doradcza – konsultacje",
+      "quantity": 3.25,
+      "unit_net": 217.63,
+      "vat_rate": 23,
+      "line_net": 707.3,
+      "line_vat": 162.68,
+      "line_gross": 869.98
+    },
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 377.12,
+      "unit_net": 4.38,
+      "vat_rate": 23,
+      "line_net": 1651.79,
+      "line_vat": 379.91,
+      "line_gross": 2031.7
+    },
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 1,
+      "unit_net": 477.05,
+      "vat_rate": 23,
+      "line_net": 477.05,
+      "line_vat": 109.72,
+      "line_gross": 586.77
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 1,
+      "unit_net": 1206.02,
+      "vat_rate": 23,
+      "line_net": 1206.02,
+      "line_vat": 277.38,
+      "line_gross": 1483.4
+    },
+    {
+      "description": "Usługa sprzątania biura",
+      "quantity": 3,
+      "unit_net": 1425.01,
+      "vat_rate": 23,
+      "line_net": 4275.03,
+      "line_vat": 983.26,
+      "line_gross": 5258.29
+    },
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 1,
+      "unit_net": 325.83,
+      "vat_rate": 23,
+      "line_net": 325.83,
+      "line_vat": 74.94,
+      "line_gross": 400.77
+    },
+    {
+      "description": "Toner do drukarki laserowej",
+      "quantity": 1,
+      "unit_net": 393.68,
+      "vat_rate": 23,
+      "line_net": 393.68,
+      "line_vat": 90.55,
+      "line_gross": 484.23
+    },
+    {
+      "description": "Licencja oprogramowania – 12 mies.",
+      "quantity": 1,
+      "unit_net": 1023.96,
+      "vat_rate": 23,
+      "line_net": 1023.96,
+      "line_vat": 235.51,
+      "line_gross": 1259.47
+    }
+  ],
+  "net_total": 10060.66,
+  "vat_total": 2313.95,
+  "gross_total": 12374.61
+}

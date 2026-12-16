@@ -1,0 +1,128 @@
+{
+  "document_number": "F-037/26",
+  "issue_date": "2026-05-22",
+  "sale_date": "2026-05-22",
+  "due_date": "2026-05-29",
+  "currency": "PLN",
+  "seller": {
+    "name": "Jarzębina Elektro sp.k.",
+    "tax_id": "7555290891"
+  },
+  "buyer": {
+    "name": "Szafir Szkolenia sp. z o.o.",
+    "tax_id": "8653686403"
+  },
+  "line_items": [
+    {
+      "description": "Usługa noclegowa – pokój 1-os.",
+      "quantity": 25,
+      "unit_net": 403.64,
+      "vat_rate": 8,
+      "line_net": 10091.0,
+      "line_vat": 807.28,
+      "line_gross": 10898.28
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 816.79,
+      "vat_rate": 23,
+      "line_net": 816.79,
+      "line_vat": 187.86,
+      "line_gross": 1004.65
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 5,
+      "unit_net": 26.73,
+      "vat_rate": 23,
+      "line_net": 133.65,
+      "line_vat": 30.74,
+      "line_gross": 164.39
+    },
+    {
+      "description": "Książka – podręcznik branżowy",
+      "quantity": 1,
+      "unit_net": 108.02,
+      "vat_rate": 5,
+      "line_net": 108.02,
+      "line_vat": 5.4,
+      "line_gross": 113.42
+    },
+    {
+      "description": "Usługa sprzątania biura",
+      "quantity": 1,
+      "unit_net": 1175.14,
+      "vat_rate": 23,
+      "line_net": 1175.14,
+      "line_vat": 270.28,
+      "line_gross": 1445.42
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 1,
+      "unit_net": 2515.23,
+      "vat_rate": 23,
+      "line_net": 2515.23,
+      "line_vat": 578.5,
+      "line_gross": 3093.73
+    },
+    {
+      "description": "Licencja oprogramowania – 12 mies.",
+      "quantity": 2,
+      "unit_net": 810.78,
+      "vat_rate": 23,
+      "line_net": 1621.56,
+      "line_vat": 372.96,
+      "line_gross": 1994.52
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 1,
+      "unit_net": 1655.05,
+      "vat_rate": 23,
+      "line_net": 1655.05,
+      "line_vat": 380.66,
+      "line_gross": 2035.71
+    },
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 1,
+      "unit_net": 359.83,
+      "vat_rate": 23,
+      "line_net": 359.83,
+      "line_vat": 82.76,
+      "line_gross": 442.59
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 2,
+      "unit_net": 7721.47,
+      "vat_rate": 23,
+      "line_net": 15442.94,
+      "line_vat": 3551.88,
+      "line_gross": 18994.82
+    },
+    {
+      "description": "Catering – przerwa kawowa",
+      "quantity": 50,
+      "unit_net": 53.46,
+      "vat_rate": 8,
+      "line_net": 2673.0,
+      "line_vat": 213.84,
+      "line_gross": 2886.84
+    },
+    {
+      "description": "Catering – zestaw lunchowy",
+      "quantity": 20,
+      "unit_net": 69.64,
+      "vat_rate": 8,
+      "line_net": 1392.8,
+      "line_vat": 111.42,
+      "line_gross": 1504.22
+    }
+  ],
+  "net_total": 37985.01,
+  "vat_total": 6593.58,
+  "gross_total": 44578.59
+}

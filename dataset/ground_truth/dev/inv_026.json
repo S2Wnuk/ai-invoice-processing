@@ -1,0 +1,47 @@
+{
+  "document_number": "F-045/26",
+  "issue_date": "2026-06-14",
+  "sale_date": "2026-06-14",
+  "due_date": "2026-06-28",
+  "currency": "PLN",
+  "seller": {
+    "name": "Modrzew Budownictwo sp. z o.o.",
+    "tax_id": "8936018471"
+  },
+  "buyer": {
+    "name": "Malwa Instalacje sp.j.",
+    "tax_id": "457271138"
+  },
+  "line_items": [
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 2,
+      "unit_net": 2888.48,
+      "vat_rate": 23,
+      "line_net": 5776.96,
+      "line_vat": 1328.7,
+      "line_gross": 7105.66
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 774.81,
+      "vat_rate": 23,
+      "line_net": 774.81,
+      "line_vat": 178.21,
+      "line_gross": 953.02
+    },
+    {
+      "description": "Usługa doradcza – konsultacje",
+      "quantity": 1.5,
+      "unit_net": 158.29,
+      "vat_rate": 23,
+      "line_net": 237.44,
+      "line_vat": 54.61,
+      "line_gross": 292.05
+    }
+  ],
+  "net_total": 6789.21,
+  "vat_total": 1561.52,
+  "gross_total": 8350.73
+}

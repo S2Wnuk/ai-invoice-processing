@@ -1,0 +1,29 @@
+{
+  "document_number": "FV/33/08/2026",
+  "issue_date": "2026-08-05",
+  "sale_date": "2026-08-05",
+  "due_date": "2026-09-04",
+  "currency": "PLN",
+  "seller": {
+    "name": "Halny Media sp. z o.o.",
+    "tax_id": "2432331874"
+  },
+  "buyer": {
+    "name": "Bursztyn Instalacje sp.k.",
+    "tax_id": "8136863992"
+  },
+  "line_items": [
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 1,
+      "unit_net": 519.44,
+      "vat_rate": 23,
+      "line_net": 519.44,
+      "line_vat": 119.47,
+      "line_gross": 638.91
+    }
+  ],
+  "net_total": 519.44,
+  "vat_total": 119.47,
+  "gross_total": 638.91
+}

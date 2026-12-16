@@ -1,0 +1,41 @@
+file,split,layout,num_line_items,vat_rates,sale_date_differs,case_type,injected_defect,defect_description,expected_status
+inv_001,dev,B,5,23|8,True,valid,,,valid
+inv_002,holdout,C,2,23|0,True,valid,,,valid
+inv_003,dev,B,8,23,False,valid,,,valid
+inv_004,dev,B,9,23|5,False,valid,,,valid
+inv_005,dev,C,3,23,True,valid,,,valid
+inv_006,dev,C,3,23,False,valid,,,valid
+inv_007,holdout,A,5,23,False,error,VAT_TOTAL_WRONG,VAT w podsumowaniu policzony stawką 22% zamiast 23%,needs_review
+inv_008,holdout,C,3,23,False,valid,,,valid
+inv_009,dev,C,2,23,False,valid,,,valid
+inv_010,dev,C,12,23|8|5,False,valid,,,valid
+inv_011,dev,B,5,23,False,error,LINES_SUM_NE_TOTALS,podsumowanie pomija ostatnią pozycję (suma pozycji ≠ netto/VAT/brutto faktury),needs_review
+inv_012,dev,A,3,8,True,valid,,,valid
+inv_013,holdout,A,1,23,False,valid,,,valid
+inv_014,dev,C,6,23,False,valid,,,valid
+inv_015,dev,B,5,23,False,valid,,,valid
+inv_016,holdout,A,4,23,False,valid,,,valid
+inv_017,dev,B,5,23,False,valid,,,valid
+inv_018,dev,A,3,23,False,error,SELLER_TAX_ID_MISSING,brak NIP sprzedawcy,needs_review
+inv_019,dev,B,3,23|5,False,valid,,,valid
+inv_020,holdout,C,10,23,False,valid,,,valid
+inv_021,dev,A,4,23|8,False,valid,,,valid
+inv_022,dev,A,4,23,True,valid,,,valid
+inv_023,holdout,B,2,23,False,valid,,,valid
+inv_024,holdout,B,2,23,False,valid,,,valid
+inv_025,dev,A,6,23|8,True,valid,,,valid
+inv_026,dev,C,3,23,False,error,BUYER_TAX_ID_FORMAT,NIP nabywcy ma 9 cyfr,needs_review
+inv_027,dev,A,1,5,True,valid,,,valid
+inv_028,dev,B,4,23,False,error,DUE_DATE_MISSING,brak terminu płatności,needs_review
+inv_029,dev,C,5,23,True,error,GROSS_NE_NET_PLUS_VAT,brutto z przestawionymi cyframi (brutto ≠ netto + VAT),needs_review
+inv_030,holdout,C,1,23,False,valid,,,valid
+inv_031,dev,A,2,8,True,valid,,,valid
+inv_032,holdout,B,4,23,True,error,SELLER_TAX_ID_CHECKSUM,NIP sprzedawcy z błędną cyfrą kontrolną,needs_review
+inv_033,holdout,B,4,23|8|5,True,valid,,,valid
+inv_034,dev,A,7,23|8,False,valid,,,valid
+inv_035,holdout,C,4,23,False,error,DUE_BEFORE_ISSUE,termin płatności wcześniejszy niż data wystawienia,needs_review
+inv_036,holdout,B,11,23,False,valid,,,valid
+inv_037,dev,C,1,0,True,valid,,,valid
+inv_038,dev,A,3,23,False,error,DOCUMENT_NUMBER_MISSING,brak numeru faktury,needs_review
+inv_039,holdout,A,5,23,False,error,LINE_NET_NE_QTY_X_PRICE,jedna pozycja: wartość netto ≠ ilość × cena,needs_review
+inv_040,holdout,A,7,23,True,valid,,,valid

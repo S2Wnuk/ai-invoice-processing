@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Invoice",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["document_number", "issue_date", "sale_date", "due_date", "currency",
+               "seller", "buyer", "line_items", "net_total", "vat_total", "gross_total"],
+  "properties": {
+    "document_number": { "type": ["string", "null"] },
+    "issue_date":      { "type": ["string", "null"], "format": "date" },
+    "sale_date":       { "type": ["string", "null"], "format": "date" },
+    "due_date":        { "type": ["string", "null"], "format": "date" },
+    "currency":        { "type": ["string", "null"] },
+    "seller": {
+      "type": "object", "additionalProperties": false, "required": ["name", "tax_id"],
+      "properties": { "name": { "type": ["string", "null"] }, "tax_id": { "type": ["string", "null"] } }
+    },
+    "buyer": {
+      "type": "object", "additionalProperties": false, "required": ["name", "tax_id"],
+      "properties": { "name": { "type": ["string", "null"] }, "tax_id": { "type": ["string", "null"] } }
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["description", "quantity", "unit_net", "vat_rate", "line_net", "line_vat", "line_gross"],
+        "properties": {
+          "description": { "type": ["string", "null"] },
+          "quantity":    { "type": ["number", "null"] },
+          "unit_net":    { "type": ["number", "null"] },
+          "vat_rate":    { "type": ["number", "null"] },
+          "line_net":    { "type": ["number", "null"] },
+          "line_vat":    { "type": ["number", "null"] },
+          "line_gross":  { "type": ["number", "null"] }
+        }
+      }
+    },
+    "net_total":   { "type": ["number", "null"] },
+    "vat_total":   { "type": ["number", "null"] },
+    "gross_total": { "type": ["number", "null"] }
+  }
+}

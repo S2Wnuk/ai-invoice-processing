@@ -1,0 +1,65 @@
+{
+  "document_number": "2026/03/0040",
+  "issue_date": "2026-03-22",
+  "sale_date": "2026-03-07",
+  "due_date": "2026-04-05",
+  "currency": "PLN",
+  "seller": {
+    "name": "Dębina Hurtownia Papiernicza S.A.",
+    "tax_id": "1162234728"
+  },
+  "buyer": {
+    "name": "Zefir Media sp.j.",
+    "tax_id": "7408122046"
+  },
+  "line_items": [
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 1741.39,
+      "vat_rate": 23,
+      "line_net": 1741.39,
+      "line_vat": 400.52,
+      "line_gross": 2141.91
+    },
+    {
+      "description": "Catering – przerwa kawowa",
+      "quantity": 12,
+      "unit_net": 60.28,
+      "vat_rate": 8,
+      "line_net": 723.36,
+      "line_vat": 57.87,
+      "line_gross": 781.23
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 2,
+      "unit_net": 8675.93,
+      "vat_rate": 23,
+      "line_net": 17351.86,
+      "line_vat": 3990.93,
+      "line_gross": 21342.79
+    },
+    {
+      "description": "Usługa noclegowa – pokój 1-os.",
+      "quantity": 1,
+      "unit_net": 476.23,
+      "vat_rate": 8,
+      "line_net": 476.23,
+      "line_vat": 38.1,
+      "line_gross": 514.33
+    },
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 1,
+      "unit_net": 436.01,
+      "vat_rate": 23,
+      "line_net": 436.01,
+      "line_vat": 100.28,
+      "line_gross": 536.29
+    }
+  ],
+  "net_total": 20728.85,
+  "vat_total": 4587.7,
+  "gross_total": 25316.55
+}

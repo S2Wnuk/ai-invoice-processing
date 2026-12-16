@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><style>
+@page { size: A4; margin: 0; }
+body { margin:0; font-family: Georgia, 'Times New Roman', serif; font-size:10.5pt; color:#1d2733; }
+.band { background:#1f4e79; color:#fff; padding:22px 32px; display:flex; justify-content:space-between; }
+.band .co { font-size:15pt; font-weight:bold; }
+.band .addr { font-size:9pt; opacity:.9; line-height:1.5; }
+.band .doc { text-align:right; }
+.band .doc .t { font-size:22pt; letter-spacing:1px; }
+.band .doc .num { font-size:11pt; margin-top:4px; }
+.wrap { padding:22px 32px; }
+.grid { display:flex; justify-content:space-between; gap:24px; }
+.buyer { line-height:1.5; }
+.buyer .lbl, dt { font-size:8.5pt; text-transform:uppercase; letter-spacing:.5px; color:#6b7a8c; }
+dl { margin:0; display:grid; grid-template-columns:auto auto; column-gap:14px; row-gap:3px; }
+dd { margin:0; }
+table { width:100%; border-collapse:collapse; margin-top:22px; font-size:9.5pt; }
+th { text-align:right; font-size:8.5pt; color:#6b7a8c; text-transform:uppercase; border-bottom:2px solid #1f4e79; padding:6px 4px; }
+td { text-align:right; padding:7px 4px; border-bottom:1px solid #dde3ea; }
+.l { text-align:left; }
+.totals { margin-left:auto; width:46%; margin-top:14px; }
+.totals div { display:flex; justify-content:space-between; padding:3px 0; }
+.totals .g { font-size:13pt; font-weight:bold; border-top:2px solid #1f4e79; padding-top:6px; margin-top:4px; }
+.note { margin-top:26px; font-size:9pt; color:#4a5868; line-height:1.6; }
+.synthetic { margin-top:30px; font-size:7pt; color:#9aa5b1; text-align:center; }
+</style></head><body>
+<div class="band"><div><div class="co">Sokolnik Budownictwo sp. z o.o.</div>
+<div class="addr">ul. Lipowa 96, 90-906 Łódź<br>NIP: PL7188043183</div></div>
+<div class="doc"><div class="t">FAKTURA</div><div class='num'>Nr 2026/07/0059</div></div></div>
+<div class="wrap"><div class="grid">
+<div class="buyer"><div class="lbl">Nabywca</div><b>Granitex Serwis sp.j.</b><br>ul. Torowa 63B<br>45-387 Opole<br>NIP: PL2801706093</div>
+<dl><dt>Data wystawienia</dt><dd>9 lipca 2026</dd>
+<dt>Data dostawy / wykonania usługi</dt><dd>9 lipca 2026</dd><dt>Termin płatności</dt><dd>14 dni (do 23 lipca 2026)</dd>
+<dt>Waluta</dt><dd>PLN</dd></dl></div>
+<table><thead><tr><th class="l">Opis</th><th>Ilość</th><th>Cena jedn. netto</th><th>VAT</th>
+<th>Netto</th><th>Kwota VAT</th><th>Brutto</th></tr></thead><tbody><tr><td class='l'>Wdrożenie systemu CRM – moduł sprzedaży</td><td>1 usł.</td><td>10 934,36 zł</td><td>23%</td><td>10 934,36 zł</td><td>2 514,90 zł</td><td>13 449,26 zł</td></tr><tr><td class='l'>Projekt graficzny – materiały reklamowe</td><td>2 usł.</td><td>3 560,13 zł</td><td>23%</td><td>7 120,26 zł</td><td>1 637,66 zł</td><td>8 757,92 zł</td></tr><tr><td class='l'>Monitor 27&quot; IPS</td><td>1 szt.</td><td>765,05 zł</td><td>23%</td><td>765,05 zł</td><td>175,96 zł</td><td>941,01 zł</td></tr><tr><td class='l'>Hosting serwera VPS – miesiąc</td><td>50 mies.</td><td>132,76 zł</td><td>23%</td><td>6 638,00 zł</td><td>1 526,74 zł</td><td>8 164,74 zł</td></tr><tr><td class='l'>Laptop 14&quot; 16 GB RAM, 512 GB SSD</td><td>3 szt.</td><td>5 039,42 zł</td><td>23%</td><td>15 118,26 zł</td><td>3 477,20 zł</td><td>18 595,46 zł</td></tr></tbody></table>
+<div class="totals"><div><span>Razem netto</span><span>40 575,93 zł</span></div>
+<div><span>Razem VAT</span><span>9 332,46 zł</span></div>
+<div class="g"><span>Razem do zapłaty</span><span>49 908,39 zł</span></div></div>
+<div class="note">Płatność przelewem na rachunek: 23 6331 1129 1780 0365 5872 6235<br>
+W tytule przelewu prosimy podać numer faktury.<br>Fakturę wystawił(a): Michał Olszewski</div>
+<div class="synthetic">Dokument syntetyczny wygenerowany do celów testowych – nie stanowi faktury.</div></div></body></html>

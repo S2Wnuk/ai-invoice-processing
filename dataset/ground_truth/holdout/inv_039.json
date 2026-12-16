@@ -1,0 +1,65 @@
+{
+  "document_number": "FV/97/05/2026",
+  "issue_date": "2026-05-17",
+  "sale_date": "2026-05-17",
+  "due_date": "2026-06-16",
+  "currency": "PLN",
+  "seller": {
+    "name": "Krokus Systemy IT S.A.",
+    "tax_id": "2274845633"
+  },
+  "buyer": {
+    "name": "Topaz Druk i Reklama sp. z o.o.",
+    "tax_id": "4196268742"
+  },
+  "line_items": [
+    {
+      "description": "Krzesło biurowe ergonomiczne",
+      "quantity": 1,
+      "unit_net": 691.48,
+      "vat_rate": 23,
+      "line_net": 691.48,
+      "line_vat": 159.04,
+      "line_gross": 850.52
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 1,
+      "unit_net": 1541.89,
+      "vat_rate": 23,
+      "line_net": 1541.89,
+      "line_vat": 354.63,
+      "line_gross": 1896.52
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 4,
+      "unit_net": 408.23,
+      "vat_rate": 23,
+      "line_net": 1632.92,
+      "line_vat": 375.57,
+      "line_gross": 2008.49
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 1,
+      "unit_net": 25.18,
+      "vat_rate": 23,
+      "line_net": 25.18,
+      "line_vat": 5.79,
+      "line_gross": 30.97
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 4372.12,
+      "vat_rate": 23,
+      "line_net": 8744.24,
+      "line_vat": 2011.18,
+      "line_gross": 10755.42
+    }
+  ],
+  "net_total": 12635.71,
+  "vat_total": 2906.21,
+  "gross_total": 15541.92
+}

@@ -1,0 +1,29 @@
+{
+  "document_number": "F-057/26",
+  "issue_date": "2026-01-18",
+  "sale_date": "2026-01-18",
+  "due_date": "2026-02-17",
+  "currency": "PLN",
+  "seller": {
+    "name": "Modrzew Meble Biurowe sp.k.",
+    "tax_id": "7267248258"
+  },
+  "buyer": {
+    "name": "Brzask Software House sp.j.",
+    "tax_id": "5230809334"
+  },
+  "line_items": [
+    {
+      "description": "Laptop 14\" 16 GB RAM, 512 GB SSD",
+      "quantity": 1,
+      "unit_net": 5403.29,
+      "vat_rate": 23,
+      "line_net": 5403.29,
+      "line_vat": 1242.76,
+      "line_gross": 6646.05
+    }
+  ],
+  "net_total": 5403.29,
+  "vat_total": 1242.76,
+  "gross_total": 6646.05
+}

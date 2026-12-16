@@ -1,0 +1,56 @@
+{
+  "document_number": "FV/48/09/2026",
+  "issue_date": "2026-09-25",
+  "sale_date": "2026-09-25",
+  "due_date": "2026-10-16",
+  "currency": "PLN",
+  "seller": {
+    "name": "Jodła Hurtownia Papiernicza sp. z o.o.",
+    "tax_id": "9429889972"
+  },
+  "buyer": {
+    "name": "Bursztyn Doradztwo sp. z o.o.",
+    "tax_id": "8353591408"
+  },
+  "line_items": [
+    {
+      "description": "Usługa noclegowa – pokój 1-os.",
+      "quantity": 4,
+      "unit_net": 394.87,
+      "vat_rate": 8,
+      "line_net": 1579.48,
+      "line_vat": 126.36,
+      "line_gross": 1705.84
+    },
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 212.72,
+      "unit_net": 5.82,
+      "vat_rate": 23,
+      "line_net": 1238.03,
+      "line_vat": 284.75,
+      "line_gross": 1522.78
+    },
+    {
+      "description": "Usługa sprzątania biura",
+      "quantity": 3,
+      "unit_net": 2039.63,
+      "vat_rate": 23,
+      "line_net": 6118.89,
+      "line_vat": 1407.34,
+      "line_gross": 7526.23
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 2,
+      "unit_net": 3472.78,
+      "vat_rate": 23,
+      "line_net": 6945.56,
+      "line_vat": 1597.48,
+      "line_gross": 8543.04
+    }
+  ],
+  "net_total": 15881.96,
+  "vat_total": 3415.93,
+  "gross_total": 19297.89
+}

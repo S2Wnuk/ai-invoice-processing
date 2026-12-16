@@ -1,0 +1,119 @@
+{
+  "document_number": "2026/07/0082",
+  "issue_date": "2026-07-04",
+  "sale_date": "2026-07-04",
+  "due_date": "2026-07-11",
+  "currency": "PLN",
+  "seller": {
+    "name": "Zefir Software House sp. z o.o.",
+    "tax_id": "1410072643"
+  },
+  "buyer": {
+    "name": "Krokus Transport sp. z o.o.",
+    "tax_id": "2510736824"
+  },
+  "line_items": [
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 149.66,
+      "unit_net": 6.36,
+      "vat_rate": 23,
+      "line_net": 951.84,
+      "line_vat": 218.92,
+      "line_gross": 1170.76
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 3,
+      "unit_net": 4545.98,
+      "vat_rate": 23,
+      "line_net": 13637.94,
+      "line_vat": 3136.73,
+      "line_gross": 16774.67
+    },
+    {
+      "description": "Usługa sprzątania biura",
+      "quantity": 1,
+      "unit_net": 2876.97,
+      "vat_rate": 23,
+      "line_net": 2876.97,
+      "line_vat": 661.7,
+      "line_gross": 3538.67
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 1955.69,
+      "vat_rate": 23,
+      "line_net": 1955.69,
+      "line_vat": 449.81,
+      "line_gross": 2405.5
+    },
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 12,
+      "unit_net": 137.91,
+      "vat_rate": 23,
+      "line_net": 1654.92,
+      "line_vat": 380.63,
+      "line_gross": 2035.55
+    },
+    {
+      "description": "Laptop 14\" 16 GB RAM, 512 GB SSD",
+      "quantity": 1,
+      "unit_net": 4378.4,
+      "vat_rate": 23,
+      "line_net": 4378.4,
+      "line_vat": 1007.03,
+      "line_gross": 5385.43
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 1,
+      "unit_net": 10305.58,
+      "vat_rate": 23,
+      "line_net": 10305.58,
+      "line_vat": 2370.28,
+      "line_gross": 12675.86
+    },
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 98.34,
+      "unit_net": 4.69,
+      "vat_rate": 23,
+      "line_net": 461.21,
+      "line_vat": 106.08,
+      "line_gross": 567.29
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 25,
+      "unit_net": 20.73,
+      "vat_rate": 23,
+      "line_net": 518.25,
+      "line_vat": 119.2,
+      "line_gross": 637.45
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 939.89,
+      "vat_rate": 23,
+      "line_net": 939.89,
+      "line_vat": 216.17,
+      "line_gross": 1156.06
+    },
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 4,
+      "unit_net": 458.67,
+      "vat_rate": 23,
+      "line_net": 1834.68,
+      "line_vat": 421.98,
+      "line_gross": 2256.66
+    }
+  ],
+  "net_total": 39515.37,
+  "vat_total": 9088.53,
+  "gross_total": 48603.9
+}

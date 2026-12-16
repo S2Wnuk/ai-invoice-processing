@@ -1,0 +1,38 @@
+{
+  "document_number": "F-032/26",
+  "issue_date": "2026-04-21",
+  "sale_date": "2026-04-21",
+  "due_date": "2026-04-28",
+  "currency": "PLN",
+  "seller": {
+    "name": "Bursztyn Serwis sp. z o.o.",
+    "tax_id": "9651072689"
+  },
+  "buyer": {
+    "name": "Bursztyn Druk i Reklama sp.j.",
+    "tax_id": "9752269494"
+  },
+  "line_items": [
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 1479.24,
+      "vat_rate": 23,
+      "line_net": 1479.24,
+      "line_vat": 340.23,
+      "line_gross": 1819.47
+    },
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 261.35,
+      "unit_net": 6.36,
+      "vat_rate": 23,
+      "line_net": 1662.19,
+      "line_vat": 382.3,
+      "line_gross": 2044.49
+    }
+  ],
+  "net_total": 3141.43,
+  "vat_total": 722.53,
+  "gross_total": 3863.96
+}

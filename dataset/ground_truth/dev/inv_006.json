@@ -1,0 +1,47 @@
+{
+  "document_number": "F-022/26",
+  "issue_date": "2026-08-31",
+  "sale_date": "2026-08-31",
+  "due_date": "2026-09-21",
+  "currency": "PLN",
+  "seller": {
+    "name": "Lazur Catering sp.k.",
+    "tax_id": "2857753575"
+  },
+  "buyer": {
+    "name": "Kormoran Elektro sp.k.",
+    "tax_id": "2830590859"
+  },
+  "line_items": [
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 1,
+      "unit_net": 577.68,
+      "vat_rate": 23,
+      "line_net": 577.68,
+      "line_vat": 132.87,
+      "line_gross": 710.55
+    },
+    {
+      "description": "Krzesło biurowe ergonomiczne",
+      "quantity": 3,
+      "unit_net": 830.19,
+      "vat_rate": 23,
+      "line_net": 2490.57,
+      "line_vat": 572.83,
+      "line_gross": 3063.4
+    },
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 3,
+      "unit_net": 555.29,
+      "vat_rate": 23,
+      "line_net": 1665.87,
+      "line_vat": 383.15,
+      "line_gross": 2049.02
+    }
+  ],
+  "net_total": 4734.12,
+  "vat_total": 1088.85,
+  "gross_total": 5822.97
+}

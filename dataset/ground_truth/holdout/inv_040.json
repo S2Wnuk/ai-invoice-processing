@@ -1,0 +1,83 @@
+{
+  "document_number": "FV/102/01/2026",
+  "issue_date": "2026-01-24",
+  "sale_date": "2026-01-23",
+  "due_date": "2026-02-07",
+  "currency": "PLN",
+  "seller": {
+    "name": "Kalina Doradztwo sp. z o.o.",
+    "tax_id": "8236923883"
+  },
+  "buyer": {
+    "name": "Torfowisko Transport S.A.",
+    "tax_id": "5005182907"
+  },
+  "line_items": [
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 6.61,
+      "unit_net": 5.93,
+      "vat_rate": 23,
+      "line_net": 39.2,
+      "line_vat": 9.02,
+      "line_gross": 48.22
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 3,
+      "unit_net": 1438.48,
+      "vat_rate": 23,
+      "line_net": 4315.44,
+      "line_vat": 992.55,
+      "line_gross": 5307.99
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 1,
+      "unit_net": 564.53,
+      "vat_rate": 23,
+      "line_net": 564.53,
+      "line_vat": 129.84,
+      "line_gross": 694.37
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 1,
+      "unit_net": 4030.98,
+      "vat_rate": 23,
+      "line_net": 4030.98,
+      "line_vat": 927.13,
+      "line_gross": 4958.11
+    },
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 1,
+      "unit_net": 182.69,
+      "vat_rate": 23,
+      "line_net": 182.69,
+      "line_vat": 42.02,
+      "line_gross": 224.71
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 3,
+      "unit_net": 3887.12,
+      "vat_rate": 23,
+      "line_net": 11661.36,
+      "line_vat": 2682.11,
+      "line_gross": 14343.47
+    },
+    {
+      "description": "Laptop 14\" 16 GB RAM, 512 GB SSD",
+      "quantity": 2,
+      "unit_net": 4249.19,
+      "vat_rate": 23,
+      "line_net": 8498.38,
+      "line_vat": 1954.63,
+      "line_gross": 10453.01
+    }
+  ],
+  "net_total": 29292.58,
+  "vat_total": 6737.3,
+  "gross_total": 36029.88
+}

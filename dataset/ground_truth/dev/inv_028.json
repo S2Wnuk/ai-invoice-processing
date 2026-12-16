@@ -1,0 +1,56 @@
+{
+  "document_number": "2026/03/0071",
+  "issue_date": "2026-03-09",
+  "sale_date": "2026-03-09",
+  "due_date": null,
+  "currency": "PLN",
+  "seller": {
+    "name": "Topaz Media sp. z o.o.",
+    "tax_id": "3641356152"
+  },
+  "buyer": {
+    "name": "Granitex Elektro S.A.",
+    "tax_id": "3300119089"
+  },
+  "line_items": [
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 202.12,
+      "unit_net": 6.92,
+      "vat_rate": 23,
+      "line_net": 1398.67,
+      "line_vat": 321.69,
+      "line_gross": 1720.36
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 1,
+      "unit_net": 525.82,
+      "vat_rate": 23,
+      "line_net": 525.82,
+      "line_vat": 120.94,
+      "line_gross": 646.76
+    },
+    {
+      "description": "Krzesło biurowe ergonomiczne",
+      "quantity": 1,
+      "unit_net": 603.61,
+      "vat_rate": 23,
+      "line_net": 603.61,
+      "line_vat": 138.83,
+      "line_gross": 742.44
+    },
+    {
+      "description": "Licencja oprogramowania – 12 mies.",
+      "quantity": 1,
+      "unit_net": 1234.53,
+      "vat_rate": 23,
+      "line_net": 1234.53,
+      "line_vat": 283.94,
+      "line_gross": 1518.47
+    }
+  ],
+  "net_total": 3762.63,
+  "vat_total": 865.4,
+  "gross_total": 4628.03
+}

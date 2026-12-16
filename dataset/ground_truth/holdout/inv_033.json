@@ -1,0 +1,56 @@
+{
+  "document_number": "2026/04/0075",
+  "issue_date": "2026-04-12",
+  "sale_date": "2026-03-27",
+  "due_date": "2026-05-12",
+  "currency": "PLN",
+  "seller": {
+    "name": "Brzask Budownictwo sp.j.",
+    "tax_id": "4034549209"
+  },
+  "buyer": {
+    "name": "Jarzębina Druk i Reklama sp.j.",
+    "tax_id": "6929125555"
+  },
+  "line_items": [
+    {
+      "description": "Książka – podręcznik branżowy",
+      "quantity": 2,
+      "unit_net": 89.44,
+      "vat_rate": 5,
+      "line_net": 178.88,
+      "line_vat": 8.94,
+      "line_gross": 187.82
+    },
+    {
+      "description": "Catering – przerwa kawowa",
+      "quantity": 50,
+      "unit_net": 55.83,
+      "vat_rate": 8,
+      "line_net": 2791.5,
+      "line_vat": 223.32,
+      "line_gross": 3014.82
+    },
+    {
+      "description": "Licencja oprogramowania – 12 mies.",
+      "quantity": 2,
+      "unit_net": 2890.23,
+      "vat_rate": 23,
+      "line_net": 5780.46,
+      "line_vat": 1329.51,
+      "line_gross": 7109.97
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 2324.55,
+      "vat_rate": 23,
+      "line_net": 2324.55,
+      "line_vat": 534.65,
+      "line_gross": 2859.2
+    }
+  ],
+  "net_total": 11075.39,
+  "vat_total": 2096.42,
+  "gross_total": 13171.81
+}

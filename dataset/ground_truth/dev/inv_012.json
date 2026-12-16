@@ -1,0 +1,47 @@
+{
+  "document_number": "FV/29/07/2026",
+  "issue_date": "2026-07-21",
+  "sale_date": "2026-07-04",
+  "due_date": "2026-08-11",
+  "currency": "PLN",
+  "seller": {
+    "name": "Zefir Catering sp. z o.o.",
+    "tax_id": "7602888177"
+  },
+  "buyer": {
+    "name": "Jodła Software House sp. z o.o.",
+    "tax_id": "4210654365"
+  },
+  "line_items": [
+    {
+      "description": "Catering – zestaw lunchowy",
+      "quantity": 10,
+      "unit_net": 49.56,
+      "vat_rate": 8,
+      "line_net": 495.6,
+      "line_vat": 39.65,
+      "line_gross": 535.25
+    },
+    {
+      "description": "Catering – przerwa kawowa",
+      "quantity": 20,
+      "unit_net": 64.96,
+      "vat_rate": 8,
+      "line_net": 1299.2,
+      "line_vat": 103.94,
+      "line_gross": 1403.14
+    },
+    {
+      "description": "Usługa noclegowa – pokój 1-os.",
+      "quantity": 50,
+      "unit_net": 253.23,
+      "vat_rate": 8,
+      "line_net": 12661.5,
+      "line_vat": 1012.92,
+      "line_gross": 13674.42
+    }
+  ],
+  "net_total": 14456.3,
+  "vat_total": 1156.51,
+  "gross_total": 15612.81
+}

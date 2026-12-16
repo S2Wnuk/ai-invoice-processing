@@ -1,0 +1,101 @@
+{
+  "document_number": "2026/05/0044",
+  "issue_date": "2026-05-18",
+  "sale_date": "2026-05-18",
+  "due_date": "2026-06-17",
+  "currency": "PLN",
+  "seller": {
+    "name": "Przystań Elektro sp. z o.o.",
+    "tax_id": "9960432430"
+  },
+  "buyer": {
+    "name": "Malwa Elektro sp.j.",
+    "tax_id": "3985189201"
+  },
+  "line_items": [
+    {
+      "description": "Usługa doradcza – konsultacje",
+      "quantity": 12.5,
+      "unit_net": 342.94,
+      "vat_rate": 23,
+      "line_net": 4286.75,
+      "line_vat": 985.95,
+      "line_gross": 5272.7
+    },
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 142.54,
+      "unit_net": 6.29,
+      "vat_rate": 23,
+      "line_net": 896.58,
+      "line_vat": 206.21,
+      "line_gross": 1102.79
+    },
+    {
+      "description": "Książka – podręcznik branżowy",
+      "quantity": 4,
+      "unit_net": 65.44,
+      "vat_rate": 5,
+      "line_net": 261.76,
+      "line_vat": 13.09,
+      "line_gross": 274.85
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 1,
+      "unit_net": 1524.34,
+      "vat_rate": 23,
+      "line_net": 1524.34,
+      "line_vat": 350.6,
+      "line_gross": 1874.94
+    },
+    {
+      "description": "Krzesło biurowe ergonomiczne",
+      "quantity": 1,
+      "unit_net": 910.2,
+      "vat_rate": 23,
+      "line_net": 910.2,
+      "line_vat": 209.35,
+      "line_gross": 1119.55
+    },
+    {
+      "description": "Toner do drukarki laserowej",
+      "quantity": 5,
+      "unit_net": 221.2,
+      "vat_rate": 23,
+      "line_net": 1106.0,
+      "line_vat": 254.38,
+      "line_gross": 1360.38
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 1,
+      "unit_net": 482.9,
+      "vat_rate": 23,
+      "line_net": 482.9,
+      "line_vat": 111.07,
+      "line_gross": 593.97
+    },
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 3,
+      "unit_net": 845.1,
+      "vat_rate": 23,
+      "line_net": 2535.3,
+      "line_vat": 583.12,
+      "line_gross": 3118.42
+    },
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 223.79,
+      "unit_net": 3.72,
+      "vat_rate": 23,
+      "line_net": 832.5,
+      "line_vat": 191.48,
+      "line_gross": 1023.98
+    }
+  ],
+  "net_total": 12836.33,
+  "vat_total": 2905.25,
+  "gross_total": 15741.58
+}

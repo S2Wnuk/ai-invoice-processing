@@ -1,0 +1,56 @@
+{
+  "document_number": "FV/53/01/2026",
+  "issue_date": "2026-01-25",
+  "sale_date": "2026-01-05",
+  "due_date": "2026-02-01",
+  "currency": "PLN",
+  "seller": {
+    "name": "Brzask Catering sp. z o.o.",
+    "tax_id": "8232794012"
+  },
+  "buyer": {
+    "name": "Sokolnik Budownictwo S.A.",
+    "tax_id": "3621383186"
+  },
+  "line_items": [
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 10,
+      "unit_net": 410.76,
+      "vat_rate": 23,
+      "line_net": 4107.6,
+      "line_vat": 944.75,
+      "line_gross": 5052.35
+    },
+    {
+      "description": "Laptop 14\" 16 GB RAM, 512 GB SSD",
+      "quantity": 3,
+      "unit_net": 4245.77,
+      "vat_rate": 23,
+      "line_net": 12737.31,
+      "line_vat": 2929.58,
+      "line_gross": 15666.89
+    },
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 3253.4,
+      "vat_rate": 23,
+      "line_net": 3253.4,
+      "line_vat": 748.28,
+      "line_gross": 4001.68
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 3,
+      "unit_net": 3103.18,
+      "vat_rate": 23,
+      "line_net": 9309.54,
+      "line_vat": 2141.19,
+      "line_gross": 11450.73
+    }
+  ],
+  "net_total": 29407.85,
+  "vat_total": 6763.8,
+  "gross_total": 36171.65
+}

@@ -1,0 +1,56 @@
+{
+  "document_number": "F-061/26",
+  "issue_date": "2026-01-29",
+  "sale_date": "2026-01-29",
+  "due_date": "2026-01-22",
+  "currency": "PLN",
+  "seller": {
+    "name": "Topaz Serwis sp. z o.o.",
+    "tax_id": "1925631023"
+  },
+  "buyer": {
+    "name": "Jarzębina Doradztwo sp. z o.o.",
+    "tax_id": "6857841531"
+  },
+  "line_items": [
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 3433.78,
+      "vat_rate": 23,
+      "line_net": 3433.78,
+      "line_vat": 789.77,
+      "line_gross": 4223.55
+    },
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 1,
+      "unit_net": 377.54,
+      "vat_rate": 23,
+      "line_net": 377.54,
+      "line_vat": 86.83,
+      "line_gross": 464.37
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 2,
+      "unit_net": 4415.56,
+      "vat_rate": 23,
+      "line_net": 8831.12,
+      "line_vat": 2031.16,
+      "line_gross": 10862.28
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 1595.32,
+      "vat_rate": 23,
+      "line_net": 1595.32,
+      "line_vat": 366.92,
+      "line_gross": 1962.24
+    }
+  ],
+  "net_total": 14237.76,
+  "vat_total": 3274.68,
+  "gross_total": 17512.44
+}

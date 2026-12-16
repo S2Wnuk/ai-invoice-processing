@@ -1,0 +1,38 @@
+{
+  "document_number": "FV/74/02/2026",
+  "issue_date": "2026-02-09",
+  "sale_date": "2026-01-24",
+  "due_date": "2026-03-11",
+  "currency": "PLN",
+  "seller": {
+    "name": "Torfowisko Elektro sp.j.",
+    "tax_id": "7883232415"
+  },
+  "buyer": {
+    "name": "Szafir Elektro sp.j.",
+    "tax_id": "3503616462"
+  },
+  "line_items": [
+    {
+      "description": "Usługa noclegowa – pokój 1-os.",
+      "quantity": 1,
+      "unit_net": 322.63,
+      "vat_rate": 8,
+      "line_net": 322.63,
+      "line_vat": 25.81,
+      "line_gross": 348.44
+    },
+    {
+      "description": "Catering – przerwa kawowa",
+      "quantity": 1,
+      "unit_net": 51.2,
+      "vat_rate": 8,
+      "line_net": 51.2,
+      "line_vat": 4.1,
+      "line_gross": 55.3
+    }
+  ],
+  "net_total": 373.83,
+  "vat_total": 29.91,
+  "gross_total": 403.74
+}

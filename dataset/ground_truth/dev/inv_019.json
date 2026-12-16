@@ -1,0 +1,47 @@
+{
+  "document_number": "2026/10/0061",
+  "issue_date": "2026-10-19",
+  "sale_date": "2026-10-19",
+  "due_date": "2026-11-02",
+  "currency": "PLN",
+  "seller": {
+    "name": "Nadbrzeże Instalacje sp. z o.o.",
+    "tax_id": "1924884615"
+  },
+  "buyer": {
+    "name": "Cyprys Szkolenia sp. z o.o.",
+    "tax_id": "3246657713"
+  },
+  "line_items": [
+    {
+      "description": "Książka – podręcznik branżowy",
+      "quantity": 3,
+      "unit_net": 133.31,
+      "vat_rate": 5,
+      "line_net": 399.93,
+      "line_vat": 20.0,
+      "line_gross": 419.93
+    },
+    {
+      "description": "Krzesło biurowe ergonomiczne",
+      "quantity": 3,
+      "unit_net": 633.8,
+      "vat_rate": 23,
+      "line_net": 1901.4,
+      "line_vat": 437.32,
+      "line_gross": 2338.72
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 3,
+      "unit_net": 8479.46,
+      "vat_rate": 23,
+      "line_net": 25438.38,
+      "line_vat": 5850.83,
+      "line_gross": 31289.21
+    }
+  ],
+  "net_total": 27739.71,
+  "vat_total": 6308.15,
+  "gross_total": 34047.86
+}

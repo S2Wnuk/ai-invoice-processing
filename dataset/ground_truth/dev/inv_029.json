@@ -1,0 +1,65 @@
+{
+  "document_number": "F-051/26",
+  "issue_date": "2026-01-24",
+  "sale_date": "2026-01-11",
+  "due_date": "2026-01-31",
+  "currency": "PLN",
+  "seller": {
+    "name": "Jodła Logistyka sp. z o.o.",
+    "tax_id": "2128920643"
+  },
+  "buyer": {
+    "name": "Topaz Szkolenia sp.j.",
+    "tax_id": "4162685510"
+  },
+  "line_items": [
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 3,
+      "unit_net": 3423.59,
+      "vat_rate": 23,
+      "line_net": 10270.77,
+      "line_vat": 2362.28,
+      "line_gross": 12633.05
+    },
+    {
+      "description": "Toner do drukarki laserowej",
+      "quantity": 4,
+      "unit_net": 326.27,
+      "vat_rate": 23,
+      "line_net": 1305.08,
+      "line_vat": 300.17,
+      "line_gross": 1605.25
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 4,
+      "unit_net": 367.71,
+      "vat_rate": 23,
+      "line_net": 1470.84,
+      "line_vat": 338.29,
+      "line_gross": 1809.13
+    },
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 85.74,
+      "unit_net": 5.96,
+      "vat_rate": 23,
+      "line_net": 511.01,
+      "line_vat": 117.53,
+      "line_gross": 628.54
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 1113.64,
+      "vat_rate": 23,
+      "line_net": 1113.64,
+      "line_vat": 256.14,
+      "line_gross": 1369.78
+    }
+  ],
+  "net_total": 14671.34,
+  "vat_total": 3374.41,
+  "gross_total": 18405.75
+}

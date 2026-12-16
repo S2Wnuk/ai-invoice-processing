@@ -1,0 +1,65 @@
+{
+  "document_number": "FV/20/10/2026",
+  "issue_date": "2026-10-15",
+  "sale_date": "2026-10-15",
+  "due_date": "2026-10-29",
+  "currency": "PLN",
+  "seller": {
+    "name": "Krokus Budownictwo sp.k.",
+    "tax_id": "5607232635"
+  },
+  "buyer": {
+    "name": "Halny Facility Services sp.k.",
+    "tax_id": "2460964663"
+  },
+  "line_items": [
+    {
+      "description": "Projekt graficzny – materiały reklamowe",
+      "quantity": 1,
+      "unit_net": 3071.16,
+      "vat_rate": 23,
+      "line_net": 3071.16,
+      "line_vat": 706.37,
+      "line_gross": 3777.53
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 1,
+      "unit_net": 1190.48,
+      "vat_rate": 23,
+      "line_net": 1190.48,
+      "line_vat": 273.81,
+      "line_gross": 1464.29
+    },
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 44.41,
+      "unit_net": 5.38,
+      "vat_rate": 23,
+      "line_net": 238.93,
+      "line_vat": 54.95,
+      "line_gross": 293.88
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 1,
+      "unit_net": 27.42,
+      "vat_rate": 23,
+      "line_net": 27.42,
+      "line_vat": 6.31,
+      "line_gross": 33.73
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 1,
+      "unit_net": 408.69,
+      "vat_rate": 23,
+      "line_net": 408.69,
+      "line_vat": 94.0,
+      "line_gross": 502.69
+    }
+  ],
+  "net_total": 4936.68,
+  "vat_total": 1086.07,
+  "gross_total": 6022.75
+}

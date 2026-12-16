@@ -1,0 +1,94 @@
+inv_001.pdf | qwen3:8b | 32.1s | tokeny in/out: 849/671
+zgodne pola: 45/47
+  buyer.tax_id: model='PL7408122046'  gt='7408122046'
+  seller.tax_id: model='PL1162234728'  gt='1162234728'
+inv_003.pdf | qwen3:8b | 41.5s | tokeny in/out: 1007/945
+zgodne pola: 66/68
+  buyer.tax_id: model='PL3532355627'  gt='3532355627'
+  seller.tax_id: model='PL6680664675'  gt='6680664675'
+inv_004.pdf | qwen3:8b | 46.0s | tokeny in/out: 1064/1021
+zgodne pola: 73/75
+  buyer.tax_id: model='PL3985189201'  gt='3985189201'
+  seller.tax_id: model='PL9960432430'  gt='9960432430'
+inv_005.pdf | qwen3:8b | 22.7s | tokeny in/out: 672/500
+zgodne pola: 33/33
+inv_006.pdf | qwen3:8b | 23.8s | tokeny in/out: 638/471
+zgodne pola: 33/33
+inv_009.pdf | qwen3:8b | 21.9s | tokeny in/out: 607/395
+zgodne pola: 26/26
+inv_010.pdf | qwen3:8b | 77.1s | tokeny in/out: 1090/1314
+zgodne pola: 95/96
+  line_items.7.description: model='Monitor 27'  gt='Monitor 27" IPS'
+inv_011.pdf | qwen3:8b | 41.2s | tokeny in/out: 880/701
+zgodne pola: 45/47
+  buyer.tax_id: model='PL5201724960'  gt='5201724960'
+  seller.tax_id: model='PL8561011005'  gt='8561011005'
+inv_012.pdf | qwen3:8b | 30.0s | tokeny in/out: 824/495
+zgodne pola: 29/33
+  line_items.0.description: model='Catering – zestaw lunchowy 10 os.'  gt='Catering – zestaw lunchowy'
+  line_items.0.quantity: model=1  gt=10
+  line_items.1.description: model='Catering – przerwa kawowa 20 os.'  gt='Catering – przerwa kawowa'
+  line_items.1.quantity: model=2  gt=20
+inv_014.pdf | qwen3:8b | 45.5s | tokeny in/out: 801/757
+zgodne pola: 54/54
+inv_015.pdf | qwen3:8b | 41.7s | tokeny in/out: 864/681
+zgodne pola: 45/47
+  buyer.tax_id: model='PL6198460137'  gt='6198460137'
+  seller.tax_id: model='PL9462179216'  gt='9462179216'
+inv_017.pdf | qwen3:8b | 42.7s | tokeny in/out: 873/691
+zgodne pola: 45/47
+  buyer.tax_id: model='PL2801706093'  gt='2801706093'
+  seller.tax_id: model='PL7188043183'  gt='7188043183'
+inv_018.pdf | qwen3:8b | 29.2s | tokeny in/out: 813/464
+zgodne pola: 30/33
+  line_items.0.unit_net: model=None  gt=5.81
+  line_items.1.unit_net: model=None  gt=1683.87
+  line_items.2.unit_net: model=None  gt=10717.19
+inv_019.pdf | qwen3:8b | 31.0s | tokeny in/out: 753/496
+zgodne pola: 31/33
+  buyer.tax_id: model='PL3246657713'  gt='3246657713'
+  seller.tax_id: model='PL1924884615'  gt='1924884615'
+inv_021.pdf | qwen3:8b | 39.7s | tokeny in/out: 928/616
+zgodne pola: 30/40
+  line_items.1.description: model='Olej napędowy ON 212,72 l'  gt='Olej napędowy ON'
+  line_items.1.quantity: model=5.82  gt=212.72
+  line_items.1.unit_net: model=2039.63  gt=5.82
+  line_items.2.description: model='Usługa sprzątania biura 3 mies.'  gt='Usługa sprzątania biura'
+  line_items.2.quantity: model=2  gt=3
+  line_items.3.description: model='Montaż instalacji elektrycznej 2 usł.'  gt='Montaż instalacji elektrycznej'
+  line_items.3.line_gross: model=1522.78  gt=8543.04
+  line_items.3.line_net: model=8543.04  gt=6945.56
+  line_items.3.quantity: model=3472.78  gt=2
+  line_items.3.unit_net: model=6945.56  gt=3472.78
+inv_022.pdf | qwen3:8b | 39.3s | tokeny in/out: 901/597
+zgodne pola: 40/40
+inv_025.pdf | qwen3:8b | 51.6s | tokeny in/out: 1026/797
+zgodne pola: 47/54
+  line_items.1.description: model='Usługa noclegowa – pokój 1- os.'  gt='Usługa noclegowa – pokój 1-os.'
+  line_items.2.description: model='Usługa sprzątania biura 2 mies.'  gt='Usługa sprzątania biura'
+  line_items.2.quantity: model=1  gt=2
+  line_items.4.description: model='Transport krajowy – paleta EUR 2 usł.'  gt='Transport krajowy – paleta EUR'
+  line_items.5.description: model='Olej napędowy ON 246,57 l'  gt='Olej napędowy ON'
+  line_items.5.quantity: model=6.77  gt=246.57
+  line_items.5.unit_net: model=1669.28  gt=6.77
+inv_026.pdf | qwen3:8b | 31.3s | tokeny in/out: 655/480
+zgodne pola: 33/33
+inv_027.pdf | qwen3:8b | 21.0s | tokeny in/out: 691/296
+zgodne pola: 19/19
+inv_028.pdf | qwen3:8b | 38.5s | tokeny in/out: 757/560
+zgodne pola: 40/40
+inv_029.pdf | qwen3:8b | 44.7s | tokeny in/out: 748/669
+zgodne pola: 47/47
+inv_031.pdf | qwen3:8b | 26.0s | tokeny in/out: 722/380
+zgodne pola: 26/26
+inv_034.pdf | qwen3:8b | 61.1s | tokeny in/out: 1068/870
+zgodne pola: 61/61
+inv_037.pdf | qwen3:8b | 20.1s | tokeny in/out: 550/293
+zgodne pola: 19/19
+inv_038.pdf | qwen3:8b | 32.8s | tokeny in/out: 802/471
+zgodne pola: 28/33
+  line_items.0.unit_net: model=None  gt=23.5
+  line_items.1.unit_net: model=None  gt=159.66
+  line_items.2.description: model='Olej napędowy ON 212,64 l'  gt='Olej napędowy ON'
+  line_items.2.quantity: model=6.39  gt=212.64
+  line_items.2.unit_net: model=None  gt=6.39

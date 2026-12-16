@@ -1,0 +1,110 @@
+{
+  "document_number": "F-044/26",
+  "issue_date": "2026-06-21",
+  "sale_date": "2026-06-21",
+  "due_date": "2026-07-05",
+  "currency": "PLN",
+  "seller": {
+    "name": "Brzask Instalacje sp.j.",
+    "tax_id": "4335588084"
+  },
+  "buyer": {
+    "name": "Topaz Budownictwo sp. z o.o.",
+    "tax_id": "8479500214"
+  },
+  "line_items": [
+    {
+      "description": "Serwis klimatyzacji",
+      "quantity": 1,
+      "unit_net": 653.09,
+      "vat_rate": 23,
+      "line_net": 653.09,
+      "line_vat": 150.21,
+      "line_gross": 803.3
+    },
+    {
+      "description": "Wynajem sali konferencyjnej",
+      "quantity": 1,
+      "unit_net": 1221.35,
+      "vat_rate": 23,
+      "line_net": 1221.35,
+      "line_vat": 280.91,
+      "line_gross": 1502.26
+    },
+    {
+      "description": "Monitor 27\" IPS",
+      "quantity": 3,
+      "unit_net": 1055.84,
+      "vat_rate": 23,
+      "line_net": 3167.52,
+      "line_vat": 728.53,
+      "line_gross": 3896.05
+    },
+    {
+      "description": "Kabel YDY 3x2,5 mm2",
+      "quantity": 196.15,
+      "unit_net": 6.35,
+      "vat_rate": 23,
+      "line_net": 1245.55,
+      "line_vat": 286.48,
+      "line_gross": 1532.03
+    },
+    {
+      "description": "Montaż instalacji elektrycznej",
+      "quantity": 3,
+      "unit_net": 4729.19,
+      "vat_rate": 23,
+      "line_net": 14187.57,
+      "line_vat": 3263.14,
+      "line_gross": 17450.71
+    },
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 5,
+      "unit_net": 21.58,
+      "vat_rate": 23,
+      "line_net": 107.9,
+      "line_vat": 24.82,
+      "line_gross": 132.72
+    },
+    {
+      "description": "Wdrożenie systemu CRM – moduł sprzedaży",
+      "quantity": 1,
+      "unit_net": 5170.67,
+      "vat_rate": 23,
+      "line_net": 5170.67,
+      "line_vat": 1189.25,
+      "line_gross": 6359.92
+    },
+    {
+      "description": "Hosting serwera VPS – miesiąc",
+      "quantity": 4,
+      "unit_net": 158.45,
+      "vat_rate": 23,
+      "line_net": 633.8,
+      "line_vat": 145.77,
+      "line_gross": 779.57
+    },
+    {
+      "description": "Licencja oprogramowania – 12 mies.",
+      "quantity": 3,
+      "unit_net": 2682.05,
+      "vat_rate": 23,
+      "line_net": 8046.15,
+      "line_vat": 1850.61,
+      "line_gross": 9896.76
+    },
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 371.26,
+      "unit_net": 6.94,
+      "vat_rate": 23,
+      "line_net": 2576.54,
+      "line_vat": 592.6,
+      "line_gross": 3169.14
+    }
+  ],
+  "net_total": 37010.14,
+  "vat_total": 8512.32,
+  "gross_total": 45522.46
+}

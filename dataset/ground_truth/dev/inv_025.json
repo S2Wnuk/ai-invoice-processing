@@ -1,0 +1,74 @@
+{
+  "document_number": "FV/61/02/2026",
+  "issue_date": "2026-02-18",
+  "sale_date": "2026-01-29",
+  "due_date": "2026-02-25",
+  "currency": "PLN",
+  "seller": {
+    "name": "Torfowisko Meble Biurowe S.A.",
+    "tax_id": "4490645165"
+  },
+  "buyer": {
+    "name": "Cyprys Doradztwo sp. z o.o.",
+    "tax_id": "7625567732"
+  },
+  "line_items": [
+    {
+      "description": "Papier ksero A4 80 g, ryza 500 ark.",
+      "quantity": 20,
+      "unit_net": 23.49,
+      "vat_rate": 23,
+      "line_net": 469.8,
+      "line_vat": 108.05,
+      "line_gross": 577.85
+    },
+    {
+      "description": "Usługa noclegowa – pokój 1-os.",
+      "quantity": 12,
+      "unit_net": 374.3,
+      "vat_rate": 8,
+      "line_net": 4491.6,
+      "line_vat": 359.33,
+      "line_gross": 4850.93
+    },
+    {
+      "description": "Usługa sprzątania biura",
+      "quantity": 2,
+      "unit_net": 1758.05,
+      "vat_rate": 23,
+      "line_net": 3516.1,
+      "line_vat": 808.7,
+      "line_gross": 4324.8
+    },
+    {
+      "description": "Licencja oprogramowania – 12 mies.",
+      "quantity": 2,
+      "unit_net": 2596.96,
+      "vat_rate": 23,
+      "line_net": 5193.92,
+      "line_vat": 1194.6,
+      "line_gross": 6388.52
+    },
+    {
+      "description": "Transport krajowy – paleta EUR",
+      "quantity": 2,
+      "unit_net": 232.5,
+      "vat_rate": 23,
+      "line_net": 465.0,
+      "line_vat": 106.95,
+      "line_gross": 571.95
+    },
+    {
+      "description": "Olej napędowy ON",
+      "quantity": 246.57,
+      "unit_net": 6.77,
+      "vat_rate": 23,
+      "line_net": 1669.28,
+      "line_vat": 383.93,
+      "line_gross": 2053.21
+    }
+  ],
+  "net_total": 15805.7,
+  "vat_total": 2961.56,
+  "gross_total": 18767.26
+}
