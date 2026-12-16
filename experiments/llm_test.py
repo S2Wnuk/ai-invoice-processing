@@ -5,8 +5,13 @@ from pypdf import PdfReader
 pdf = Path(sys.argv[1])
 MODEL = sys.argv[2] if len(sys.argv) > 2 else "qwen3:4b-instruct"
 schema = json.loads(Path("shared/schema/invoice.schema.json").read_text())
-mode = "layout" if "layout" in sys.argv[3:] else "plain"
-text = "\n".join(p.extract_text(extraction_mode=mode) for p in PdfReader(pdf).pages)
+mode = "plumber" if "plumber" in sys.argv[3:] else ("layout" if "layout" in sys.argv[3:] else "plain")
+if mode == "plumber":
+    import pdfplumber
+    with pdfplumber.open(pdf) as d:
+        text = "\n".join(p.extract_text(layout=True, x_density=5) for p in d.pages)
+else:
+    text = "\n".join(p.extract_text(extraction_mode=mode) for p in PdfReader(pdf).pages)
 import unicodedata
 text = unicodedata.normalize("NFKC", text)
 SYSTEM_PROMPT = Path("shared/prompts/extraction_system.txt").read_text()

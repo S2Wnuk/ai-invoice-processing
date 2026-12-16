@@ -33,21 +33,40 @@ schemat JSON przekazany w `format` (structured output).
 Po teście wstępnym poprawiono dwuznaczny opis pozycji („Wdrożenie systemu CRM – etap” → „… – moduł sprzedaży”), bo „etap 2” dało się odczytać jako część opisu. Zmiana dotyczyła tylko opisu, kwot ani podziału danych nie zmieniono.
 
 
-## 3. Ekstrakcja tekstu z PDF: pypdf w trybie `layout`
+## 3. Ekstrakcja tekstu z PDF: pdfplumber w trybie layout
 **Data:** 2026-12-16
 
 **Problem:** w layoucie A (tabela z kwotami typu `2 039,63`) płaski tekst z pypdf jest
 dwuznaczny i model mylił kolumny ilość/cena/wartość.
 
-| Wariant (8 faktur layoutu A, dev) | Wynik | Czas śr. |
-|---|---|---|
-| prompt v1, tekst zwykły | 291/320 = 90,9% | 39 s |
-| prompt v2, tekst zwykły | 283/320 = 88,4% | 33 s |
-| prompt v2, tryb layout | 313/320 = 97,8% | 41 s |
+**Krok 1:** test na 8 fakturach layoutu A (dev):
 
-**Decyzja:** `extract_text(extraction_mode="layout")`. Poprawę dała zmiana ekstrakcji, nie prompt.
-Prompt v2 = v1 + dwie zasady (separator tysięcy, przypisanie do kolumn). Zostawione, bo są ogólne
-i nieszkodliwe w trybie layout.
+| Wariant | Wynik | Czas śr. |
+|---|---|---|
+| prompt v1, pypdf zwykły | 291/320 = 90,9% | 39 s |
+| prompt v2, pypdf zwykły | 283/320 = 88,4% | 33 s |
+| prompt v2, pypdf layout | 313/320 = 97,8% | 41 s |
+
+Poprawę dała zmiana ekstrakcji, nie prompt. Prompt v2 = v1 + dwie zasady (separator tysięcy,
+przypisanie do kolumn). Zostawione, bo są ogólne i nieszkodliwe.
+
+**Krok 2:** pełny zestaw dev (25 faktur), prompt v2:
+
+| Ekstraktor | Razem | Layout A | Layout B | Layout C | Błędy NIP | Błędy w kwotach |
+|---|---|---|---|---|---|---|
+| pypdf zwykły | 95,9% | 91,4% | 96,5% | 99,7% | 14 | wiele |
+| pypdf layout | 97,8% | 97,9% | 96,0% | 99,7% | 17 | kilka |
+| **pdfplumber layout** | **98,5%** | 95,6% | **100%** | 99,7% | **2** | **0** |
+
+pypdf w trybie layout gubił adres i NIP sprzedawcy z nagłówka faktur B (8 z 9 faktur), przez co
+model przepisywał NIP nabywcy. pdfplumber (`layout=True, x_density=5`) zachowuje cały tekst i kolumny.
+Pozostałe błędy pdfplumbera są wyłącznie tekstowe: podwójne spacje w nazwach (usuwane przez normalizację)
+i opisy pozycji ucięte przy złamaniu wiersza tabeli.
+
+Czas przebiegu pdfplumber (śr. 76 s) jest niewiarygodny: w trakcie testu działała instalacja Dockera.
+Rzeczywisty czas zostanie zmierzony w porównaniu końcowym.
+
+**Decyzja:** `pdfplumber`, `extract_text(layout=True, x_density=5)`. Model, prompt i ekstraktor zamrożone.
 
 **Obserwacja:** przy fakturze bez NIP sprzedawcy (`inv_018`) model zmyślił NIP mimo zakazu w prompcie,
 w jednym wariancie przepisując NIP nabywcy. Wniosek: walidacja musi sprawdzać m.in. NIP sprzedawcy ≠ NIP nabywcy.

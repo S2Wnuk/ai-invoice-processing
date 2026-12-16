@@ -1,0 +1,66 @@
+inv_001.pdf | qwen3:8b | 37.6s | tokeny in/out: 1128/669
+zgodne pola: 47/47
+inv_003.pdf | qwen3:8b | 110.5s | tokeny in/out: 1300/940
+zgodne pola: 68/68
+inv_004.pdf | qwen3:8b | 186.6s | tokeny in/out: 1359/1019
+zgodne pola: 75/75
+inv_005.pdf | qwen3:8b | 93.6s | tokeny in/out: 981/500
+zgodne pola: 33/33
+inv_006.pdf | qwen3:8b | 82.0s | tokeny in/out: 948/472
+zgodne pola: 32/33
+  line_items.0.description: model='Transport krajowy  – paleta  EUR'  gt='Transport krajowy – paleta EUR'
+inv_009.pdf | qwen3:8b | 67.0s | tokeny in/out: 912/395
+zgodne pola: 26/26
+inv_010.pdf | qwen3:8b | 236.2s | tokeny in/out: 1455/1315
+zgodne pola: 96/96
+inv_011.pdf | qwen3:8b | 69.1s | tokeny in/out: 1161/696
+zgodne pola: 47/47
+inv_012.pdf | qwen3:8b | 49.7s | tokeny in/out: 1114/483
+zgodne pola: 32/33
+  line_items.0.description: model='Catering – lunchowy'  gt='Catering – zestaw lunchowy'
+inv_014.pdf | qwen3:8b | 76.5s | tokeny in/out: 1133/757
+zgodne pola: 54/54
+inv_015.pdf | qwen3:8b | 70.9s | tokeny in/out: 1144/680
+zgodne pola: 47/47
+inv_017.pdf | qwen3:8b | 69.5s | tokeny in/out: 1152/690
+zgodne pola: 47/47
+inv_018.pdf | qwen3:8b | 50.5s | tokeny in/out: 1104/496
+zgodne pola: 31/33
+  buyer.tax_id: model='698-750-95-97'  gt='6987509597'
+  seller.tax_id: model='6987509597'  gt=None
+inv_019.pdf | qwen3:8b | 49.2s | tokeny in/out: 1032/494
+zgodne pola: 33/33
+inv_021.pdf | qwen3:8b | 61.7s | tokeny in/out: 1228/593
+zgodne pola: 37/40
+  buyer.name: model='Bursztyn Doradztwo  sp. z o.o.'  gt='Bursztyn Doradztwo sp. z o.o.'
+  line_items.0.description: model='Usługa noclegowa – pokój'  gt='Usługa noclegowa – pokój 1-os.'
+  seller.name: model='Jodła Hurtownia  Papiernicza sp. z o.o.'  gt='Jodła Hurtownia Papiernicza sp. z o.o.'
+inv_022.pdf | qwen3:8b | 62.5s | tokeny in/out: 1195/593
+zgodne pola: 40/40
+inv_025.pdf | qwen3:8b | 83.7s | tokeny in/out: 1339/758
+zgodne pola: 50/54
+  line_items.0.description: model='Papier ksero A4 80 g, ryza'  gt='Papier ksero A4 80 g, ryza 500 ark.'
+  line_items.1.description: model='Usługa noclegowa – pokój 1-'  gt='Usługa noclegowa – pokój 1-os.'
+  line_items.3.description: model='Licencja oprogramowania –'  gt='Licencja oprogramowania – 12 mies.'
+  line_items.4.description: model='Transport krajowy – paleta'  gt='Transport krajowy – paleta EUR'
+inv_026.pdf | qwen3:8b | 50.5s | tokeny in/out: 967/480
+zgodne pola: 33/33
+inv_027.pdf | qwen3:8b | 32.7s | tokeny in/out: 968/296
+zgodne pola: 19/19
+inv_028.pdf | qwen3:8b | 62.3s | tokeny in/out: 1039/559
+zgodne pola: 40/40
+inv_029.pdf | qwen3:8b | 74.2s | tokeny in/out: 1064/669
+zgodne pola: 47/47
+inv_031.pdf | qwen3:8b | 42.3s | tokeny in/out: 1005/377
+zgodne pola: 25/26
+  line_items.0.description: model='Usługa noclegowa – pokój'  gt='Usługa noclegowa – pokój 1-os.'
+inv_034.pdf | qwen3:8b | 94.5s | tokeny in/out: 1381/864
+zgodne pola: 60/61
+  buyer.name: model='Kalina Logistyka  sp. z o.o.'  gt='Kalina Logistyka sp. z o.o.'
+inv_037.pdf | qwen3:8b | 30.3s | tokeny in/out: 846/293
+zgodne pola: 19/19
+inv_038.pdf | qwen3:8b | 48.7s | tokeny in/out: 1091/478
+zgodne pola: 30/33
+  buyer.name: model='Krokus  Meble  Biurowe  sp.j.'  gt='Krokus Meble Biurowe sp.j.'
+  line_items.0.description: model='Papier ksero A4 80 g, ryza'  gt='Papier ksero A4 80 g, ryza 500 ark.'
+  seller.name: model='Cyprys  Catering sp. z o.o.'  gt='Cyprys Catering sp. z o.o.'

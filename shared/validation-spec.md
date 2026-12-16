@@ -12,7 +12,7 @@ Obie implementacje (n8n i Python) stosują te same kroki, reguły, kody i tolera
 | Pole | Operacja |
 |---|---|
 | `seller.tax_id`, `buyer.tax_id` | usuń prefiks `PL`, spacje i kreski; pusty string → `null` |
-| pola tekstowe | obetnij białe znaki na brzegach; pusty string → `null` |
+| pola tekstowe | obetnij białe znaki na brzegach, zamień wielokrotne spacje na jedną; pusty string → `null` |
 | kwoty | zaokrąglij do 2 miejsc po przecinku |
 
 ## 2. Walidacja strukturalna → `failed`
@@ -67,16 +67,18 @@ Reszta z dzielenia sumy przez 11 musi być równa 10. cyfrze NIP (reszta 10 → 
 ### Duplikaty
 | Kod | Waga | Warunek |
 |---|---|---|
-| `DUPLICATE` | błąd | w bazie istnieje faktura o tym samym numerze i NIP sprzedawcy |
+| `DUPLICATE` | błąd | w bazie istnieje faktura o tym samym numerze i NIP sprzedawcy w tym samym pipeline |
+
+Obecnie wszystkie reguły są błędami; lista `warnings` jest zarezerwowana na przyszłe reguły.
 
 ## 4. Wynik walidacji (format wspólny)
-​```json
+```json
 {
   "status": "valid | needs_review | failed",
   "errors":   [{"code": "DUE_BEFORE_ISSUE", "field": "due_date", "message": "..."}],
   "warnings": []
 }
-​```
+```
 
 ## Statusy dokumentu
 `received` → `extracted` → `valid` / `needs_review` / `failed`
