@@ -1,0 +1,273 @@
+{
+  "name": "Invoice processing",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "7fb5aef8-f102-4720-ae0f-73f40eb82270",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/data/shared/prompts/extraction_system.txt",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "6fab356e-ac24-4c82-9406-b6f4abe023ba",
+      "name": "Read prompt"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/data/dataset/pdf/dev/inv_021.pdf",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        1120,
+        0
+      ],
+      "id": "ffbc9173-d5f8-4441-a0fc-c8111ce908cb",
+      "name": "Read PDF"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/data/shared/schema/invoice.schema.json",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        672,
+        0
+      ],
+      "id": "39b12022-ab14-4d94-a304-33766aaeaf50",
+      "name": "Read schema"
+    },
+    {
+      "parameters": {
+        "operation": "text",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        448,
+        0
+      ],
+      "id": "4a9ca997-cf11-4d27-b998-42a957b2a92f",
+      "name": "Prompt"
+    },
+    {
+      "parameters": {
+        "operation": "fromJson",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        896,
+        0
+      ],
+      "id": "3d25caa0-5b2a-4dec-bc5a-689fa1f533af",
+      "name": "Schema"
+    },
+    {
+      "parameters": {
+        "operation": "pdf",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        1344,
+        0
+      ],
+      "id": "33bdf4e8-b2f0-452a-9211-6ea2baae2e00",
+      "name": "PDF text"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:11434/api/chat",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  model: \"qwen3:8b\",\n  stream: false,\n  think: false,\n  format: $('Schema').first().json.data,\n  options: { temperature: 0, num_ctx: 8192 },\n  messages: [\n    { role: \"system\", content: $('Prompt').first().json.data },\n    { role: \"user\", content: $json.text.normalize('NFKC') }\n  ]\n}) }}",
+        "options": {
+          "timeout": 600000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1568,
+        0
+      ],
+      "id": "563748cc-b188-4fe6-a9ed-a16e0da88ae7",
+      "name": "Ollama"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Normalizacja + walidacja strukturalna i biznesowa wg shared/validation-spec.md\n// (DUPLICATE sprawdzamy osobno, zapytaniem do bazy)\nconst TOL_LINE = 0.01, TOL_TOTAL = 0.02;\nconst VAT_RATES = [23, 8, 5, 0];\nconst CURRENCIES = ['PLN'];\nconst NIP_WEIGHTS = [6, 5, 7, 2, 3, 4, 5, 6, 7];\n\nconst meta = {\n  file_name: $('Read PDF').item.binary.data.fileName,\n  raw_text: $('PDF text').item.json.text,\n  llm_duration_ms: Math.round(($json.total_duration || 0) / 1e6),\n  prompt_tokens: $json.prompt_eval_count ?? null,\n  completion_tokens: $json.eval_count ?? null,\n};\nconst result = (status, invoice, llm_output, errors) =>\n  ({ json: { ...meta, status, invoice, llm_output, errors } });\n\n// --- Parsowanie odpowiedzi LLM ---\nlet inv;\ntry {\n  inv = JSON.parse($json.message.content);\n} catch (e) {\n  return result('failed', null, null, [{ code: 'INVALID_JSON', field: null, message: e.message }]);\n}\nconst llmOutput = JSON.parse(JSON.stringify(inv));\n\n// --- 1. Normalizacja ---\nconst normText = v => {\n  if (typeof v !== 'string') return v;\n  const t = v.trim().replace(/\\s+/g, ' ');\n  return t === '' ? null : t;\n};\nconst normNip = v => {\n  if (typeof v !== 'string') return v;\n  const t = v.trim().replace(/^PL/i, '').replace(/[\\s-]/g, '');\n  return t === '' ? null : t;\n};\nconst normMoney = v => (typeof v === 'number' ? Math.round(v * 100) / 100 : v);\n\nfor (const k of ['document_number', 'issue_date', 'sale_date', 'due_date', 'currency']) inv[k] = normText(inv[k]);\nfor (const p of ['seller', 'buyer']) {\n  if (inv[p] && typeof inv[p] === 'object') {\n    inv[p].name = normText(inv[p].name);\n    inv[p].tax_id = normNip(inv[p].tax_id);\n  }\n}\nfor (const k of ['net_total', 'vat_total', 'gross_total']) inv[k] = normMoney(inv[k]);\nif (Array.isArray(inv.line_items)) {\n  for (const li of inv.line_items) {\n    if (!li || typeof li !== 'object') continue;\n    li.description = normText(li.description);\n    for (const k of ['unit_net', 'line_net', 'line_vat', 'line_gross']) li[k] = normMoney(li[k]);\n  }\n}\n\n// --- 2. Walidacja strukturalna -> failed ---\nconst structural = [];\nconst sErr = (code, field) => structural.push({ code, field, message: `Niepoprawna struktura: ${field}` });\nconst isStrOrNull = v => v === null || typeof v === 'string';\nconst isNumOrNull = v => v === null || (typeof v === 'number' && Number.isFinite(v));\nconst isIsoDate = s => {\n  if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(s)) return false;\n  const d = new Date(s + 'T00:00:00Z');\n  return !isNaN(d) && d.toISOString().slice(0, 10) === s;\n};\n\nfor (const k of ['document_number', 'issue_date', 'sale_date', 'due_date', 'currency'])\n  if (!isStrOrNull(inv[k])) sErr('SCHEMA_MISMATCH', k);\nfor (const k of ['net_total', 'vat_total', 'gross_total'])\n  if (!isNumOrNull(inv[k])) sErr('SCHEMA_MISMATCH', k);\nfor (const p of ['seller', 'buyer'])\n  if (!inv[p] || typeof inv[p] !== 'object' || !isStrOrNull(inv[p].name) || !isStrOrNull(inv[p].tax_id))\n    sErr('SCHEMA_MISMATCH', p);\nif (!Array.isArray(inv.line_items)) sErr('SCHEMA_MISMATCH', 'line_items');\nelse {\n  if (inv.line_items.length === 0) sErr('NO_LINE_ITEMS', 'line_items');\n  inv.line_items.forEach((li, i) => {\n    const ok = li && typeof li === 'object' && isStrOrNull(li.description) &&\n      ['quantity', 'unit_net', 'vat_rate', 'line_net', 'line_vat', 'line_gross'].every(k => isNumOrNull(li[k]));\n    if (!ok) sErr('SCHEMA_MISMATCH', `line_items[${i}]`);\n  });\n}\nfor (const k of ['issue_date', 'sale_date', 'due_date'])\n  if (typeof inv[k] === 'string' && !isIsoDate(inv[k])) sErr('INVALID_DATE_FORMAT', k);\n\nif (structural.length) return result('failed', null, llmOutput, structural);\n\n// --- 3. Walidacja biznesowa (zbiera wszystkie błędy) ---\nconst errors = [];\nconst err = (code, field, message) => errors.push({ code, field, message });\nconst num = v => (typeof v === 'number' ? v : NaN);          // null -> NaN -> kontrola nie przechodzi\nconst near = (a, b, tol) => Math.abs(a - b) <= tol + 1e-9;\nconst f2 = v => (Number.isFinite(v) ? v.toFixed(2) : 'brak');\n\n// Dane dokumentu\nif (!inv.document_number) err('DOCUMENT_NUMBER_MISSING', 'document_number', 'Brak numeru faktury');\nif (!inv.issue_date) err('ISSUE_DATE_MISSING', 'issue_date', 'Brak daty wystawienia');\nif (!inv.due_date) err('DUE_DATE_MISSING', 'due_date', 'Brak terminu płatności');\nelse if (inv.issue_date && inv.due_date < inv.issue_date)\n  err('DUE_BEFORE_ISSUE', 'due_date', `Termin płatności ${inv.due_date} przed datą wystawienia ${inv.issue_date}`);\nif (!CURRENCIES.includes(inv.currency)) err('UNSUPPORTED_CURRENCY', 'currency', `Nieobsługiwana waluta: ${inv.currency}`);\n\n// NIP\nconst checkNip = (role, value) => {\n  const P = role.toUpperCase(), field = `${role}.tax_id`;\n  if (!value) return err(`${P}_TAX_ID_MISSING`, field, `Brak NIP (${role})`);\n  if (!/^\\d{10}$/.test(value)) return err(`${P}_TAX_ID_FORMAT`, field, `NIP ${value} nie ma 10 cyfr`);\n  const r = NIP_WEIGHTS.reduce((s, w, i) => s + w * Number(value[i]), 0) % 11;\n  if (r === 10 || r !== Number(value[9])) err(`${P}_TAX_ID_CHECKSUM`, field, `NIP ${value} ma błędną cyfrę kontrolną`);\n};\ncheckNip('seller', inv.seller.tax_id);\ncheckNip('buyer', inv.buyer.tax_id);\nif (inv.seller.tax_id && inv.seller.tax_id === inv.buyer.tax_id)\n  err('SELLER_EQUALS_BUYER', 'seller.tax_id', 'NIP sprzedawcy jest równy NIP nabywcy');\n\n// Kwoty: pozycje\ninv.line_items.forEach((li, i) => {\n  const f = `line_items[${i}]`;\n  const q = num(li.quantity), p = num(li.unit_net), net = num(li.line_net),\n        r = num(li.vat_rate), vat = num(li.line_vat), gross = num(li.line_gross);\n  if (!near(q * p, net, TOL_LINE)) err('LINE_NET_NE_QTY_X_PRICE', f, `${q} × ${f2(p)} ≠ ${f2(net)}`);\n  if (!near(net * r / 100, vat, TOL_LINE)) err('LINE_VAT_WRONG', f, `${f2(net)} × ${r}% ≠ ${f2(vat)}`);\n  if (!near(net + vat, gross, TOL_LINE)) err('LINE_GROSS_WRONG', f, `${f2(net)} + ${f2(vat)} ≠ ${f2(gross)}`);\n  if (!VAT_RATES.includes(li.vat_rate)) err('UNSUPPORTED_VAT_RATE', f, `Stawka VAT ${li.vat_rate} spoza listy`);\n});\n\n// Kwoty: suma faktury\nconst sum = k => inv.line_items.reduce((s, li) => s + num(li[k]), 0);\nconst nt = num(inv.net_total), vt = num(inv.vat_total), gt = num(inv.gross_total);\nif (!near(sum('line_net'), nt, TOL_TOTAL)) err('LINES_SUM_NE_TOTALS', 'net_total', `Suma netto pozycji ${f2(sum('line_net'))} ≠ ${f2(nt)}`);\nif (!near(sum('line_vat'), vt, TOL_TOTAL)) err('VAT_TOTAL_WRONG', 'vat_total', `Suma VAT pozycji ${f2(sum('line_vat'))} ≠ ${f2(vt)}`);\nif (!near(nt + vt, gt, TOL_TOTAL)) err('GROSS_NE_NET_PLUS_VAT', 'gross_total', `${f2(nt)} + ${f2(vt)} ≠ ${f2(gt)}`);\n\nreturn result(errors.length ? 'needs_review' : 'valid', inv, llmOutput, errors);"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1792,
+        0
+      ],
+      "id": "eb99e4ee-8fc7-4847-bcb8-74ddd5c5762b",
+      "name": "Validate"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "WITH src AS (\n  SELECT $1::jsonb AS j\n),\ndup AS (\n  SELECT EXISTS (\n    SELECT 1 FROM invoices i, src\n    WHERE i.pipeline = 'n8n'\n      AND i.document_number = src.j->'invoice'->>'document_number'\n      AND i.seller_tax_id   = src.j->'invoice'->'seller'->>'tax_id'\n  ) AS is_dup\n),\nins AS (\n  INSERT INTO invoices (\n    pipeline, file_name, status, document_number, issue_date, sale_date, due_date, currency,\n    seller_name, seller_tax_id, buyer_name, buyer_tax_id, net_total, vat_total, gross_total,\n    raw_text, llm_output, llm_duration_ms, prompt_tokens, completion_tokens)\n  SELECT\n    'n8n',\n    j->>'file_name',\n    CASE WHEN dup.is_dup AND j->>'status' = 'valid' THEN 'needs_review' ELSE j->>'status' END,\n    j->'invoice'->>'document_number',\n    (j->'invoice'->>'issue_date')::date,\n    (j->'invoice'->>'sale_date')::date,\n    (j->'invoice'->>'due_date')::date,\n    j->'invoice'->>'currency',\n    j->'invoice'->'seller'->>'name',\n    j->'invoice'->'seller'->>'tax_id',\n    j->'invoice'->'buyer'->>'name',\n    j->'invoice'->'buyer'->>'tax_id',\n    (j->'invoice'->>'net_total')::numeric,\n    (j->'invoice'->>'vat_total')::numeric,\n    (j->'invoice'->>'gross_total')::numeric,\n    j->>'raw_text',\n    j->'llm_output',\n    (j->>'llm_duration_ms')::int,\n    (j->>'prompt_tokens')::int,\n    (j->>'completion_tokens')::int\n  FROM src, dup\n  RETURNING id, status\n),\nitems AS (\n  INSERT INTO invoice_items (invoice_id, position, description, quantity, unit_net, vat_rate, line_net, line_vat, line_gross)\n  SELECT ins.id, li.ord, li.val->>'description',\n         (li.val->>'quantity')::numeric, (li.val->>'unit_net')::numeric, (li.val->>'vat_rate')::numeric,\n         (li.val->>'line_net')::numeric, (li.val->>'line_vat')::numeric, (li.val->>'line_gross')::numeric\n  FROM ins, src,\n       jsonb_array_elements(COALESCE(src.j->'invoice'->'line_items', '[]'::jsonb)) WITH ORDINALITY AS li(val, ord)\n),\nerrs AS (\n  INSERT INTO validation_results (invoice_id, severity, code, field, message)\n  SELECT ins.id, 'error', e->>'code', e->>'field', e->>'message'\n  FROM ins, src, jsonb_array_elements(src.j->'errors') AS e\n  UNION ALL\n  SELECT ins.id, 'error', 'DUPLICATE', 'document_number', 'Faktura o tym numerze i NIP sprzedawcy już istnieje'\n  FROM ins, dup WHERE dup.is_dup\n)\nSELECT id AS invoice_id, status FROM ins;",
+        "options": {
+          "queryBatching": "independently",
+          "queryReplacement": "={{ [JSON.stringify($json)] }}"
+        }
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.9,
+      "position": [
+        2016,
+        0
+      ],
+      "id": "dea58f51-bd71-4919-bbab-b2c107df5238",
+      "name": "Save (postgres)",
+      "credentials": {
+        "postgres": {
+          "id": "0ee9ZvVknLtNnb3V",
+          "name": "Postgres account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Read prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read prompt": {
+      "main": [
+        [
+          {
+            "node": "Prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read PDF": {
+      "main": [
+        [
+          {
+            "node": "PDF text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read schema": {
+      "main": [
+        [
+          {
+            "node": "Schema",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prompt": {
+      "main": [
+        [
+          {
+            "node": "Read schema",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schema": {
+      "main": [
+        [
+          {
+            "node": "Read PDF",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "PDF text": {
+      "main": [
+        [
+          {
+            "node": "Ollama",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama": {
+      "main": [
+        [
+          {
+            "node": "Validate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate": {
+      "main": [
+        [
+          {
+            "node": "Save (postgres)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "2947936d-ec65-4ccf-81d9-3c26afeb0eab",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "ecc95ed20713fc5c727d7af0a4b4aa12b15f77ee424f7442e3984fe36261e698"
+  },
+  "nodeGroups": [],
+  "id": "o6fTfvEh7lvMMO5e",
+  "tags": []
+}
