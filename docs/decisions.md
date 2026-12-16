@@ -31,3 +31,25 @@ schemat JSON przekazany w `format` (structured output).
 - Projekt nie pokazuje integracji z płatnym API LLM (patrz niżej).
 
 Po teście wstępnym poprawiono dwuznaczny opis pozycji („Wdrożenie systemu CRM – etap” → „… – moduł sprzedaży”), bo „etap 2” dało się odczytać jako część opisu. Zmiana dotyczyła tylko opisu, kwot ani podziału danych nie zmieniono.
+
+
+## 3. Ekstrakcja tekstu z PDF: pypdf w trybie `layout`
+**Data:** 2026-12-16
+
+**Problem:** w layoucie A (tabela z kwotami typu `2 039,63`) płaski tekst z pypdf jest
+dwuznaczny i model mylił kolumny ilość/cena/wartość.
+
+| Wariant (8 faktur layoutu A, dev) | Wynik | Czas śr. |
+|---|---|---|
+| prompt v1, tekst zwykły | 291/320 = 90,9% | 39 s |
+| prompt v2, tekst zwykły | 283/320 = 88,4% | 33 s |
+| prompt v2, tryb layout | 313/320 = 97,8% | 41 s |
+
+**Decyzja:** `extract_text(extraction_mode="layout")`. Poprawę dała zmiana ekstrakcji, nie prompt.
+Prompt v2 = v1 + dwie zasady (separator tysięcy, przypisanie do kolumn). Zostawione, bo są ogólne
+i nieszkodliwe w trybie layout.
+
+**Obserwacja:** przy fakturze bez NIP sprzedawcy (`inv_018`) model zmyślił NIP mimo zakazu w prompcie,
+w jednym wariancie przepisując NIP nabywcy. Wniosek: walidacja musi sprawdzać m.in. NIP sprzedawcy ≠ NIP nabywcy.
+
+**Do ustalenia:** czy n8n uzyska porównywalny tekst (node Extract From File).

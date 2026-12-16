@@ -1,0 +1,74 @@
+inv_001.pdf | qwen3:8b | 30.5s | tokeny in/out: 936/659
+zgodne pola: 45/47
+  buyer.tax_id: model=None  gt='7408122046'
+  seller.tax_id: model='7408122046'  gt='1162234728'
+inv_003.pdf | qwen3:8b | 41.4s | tokeny in/out: 1113/943
+zgodne pola: 66/68
+  buyer.tax_id: model='PL3532355627'  gt='3532355627'
+  seller.tax_id: model='3532355627'  gt='6680664675'
+inv_004.pdf | qwen3:8b | 46.9s | tokeny in/out: 1175/1009
+zgodne pola: 73/75
+  buyer.tax_id: model=None  gt='3985189201'
+  seller.tax_id: model='3985189201'  gt='9960432430'
+inv_005.pdf | qwen3:8b | 29.6s | tokeny in/out: 780/500
+zgodne pola: 33/33
+inv_006.pdf | qwen3:8b | 32.9s | tokeny in/out: 749/471
+zgodne pola: 33/33
+inv_009.pdf | qwen3:8b | 27.4s | tokeny in/out: 710/395
+zgodne pola: 26/26
+inv_010.pdf | qwen3:8b | 87.3s | tokeny in/out: 1273/1314
+zgodne pola: 95/96
+  line_items.7.description: model='Monitor 27'  gt='Monitor 27" IPS'
+inv_011.pdf | qwen3:8b | 46.2s | tokeny in/out: 968/689
+zgodne pola: 45/47
+  buyer.tax_id: model=None  gt='5201724960'
+  seller.tax_id: model='5201724960'  gt='8561011005'
+inv_012.pdf | qwen3:8b | 33.8s | tokeny in/out: 977/487
+zgodne pola: 32/33
+  line_items.0.description: model='Catering – lunchowy'  gt='Catering – zestaw lunchowy'
+inv_014.pdf | qwen3:8b | 92.9s | tokeny in/out: 936/757
+zgodne pola: 54/54
+inv_015.pdf | qwen3:8b | 29.3s | tokeny in/out: 951/669
+zgodne pola: 45/47
+  buyer.tax_id: model=None  gt='6198460137'
+  seller.tax_id: model='6198460137'  gt='9462179216'
+inv_017.pdf | qwen3:8b | 36.4s | tokeny in/out: 961/679
+zgodne pola: 45/47
+  buyer.tax_id: model=None  gt='2801706093'
+  seller.tax_id: model='2801706093'  gt='7188043183'
+inv_018.pdf | qwen3:8b | 39.9s | tokeny in/out: 963/488
+zgodne pola: 31/33
+  line_items.2.unit_net: model=10  gt=10717.19
+  seller.tax_id: model='98765432101'  gt=None
+inv_019.pdf | qwen3:8b | 37.6s | tokeny in/out: 824/484
+zgodne pola: 31/33
+  buyer.tax_id: model=None  gt='3246657713'
+  seller.tax_id: model='3246657713'  gt='1924884615'
+inv_021.pdf | qwen3:8b | 44.8s | tokeny in/out: 1095/594
+zgodne pola: 40/40
+inv_022.pdf | qwen3:8b | 46.9s | tokeny in/out: 1065/593
+zgodne pola: 40/40
+inv_025.pdf | qwen3:8b | 53.5s | tokeny in/out: 1214/776
+zgodne pola: 51/54
+  line_items.0.description: model='Papier ksero A4 80 g, ryza'  gt='Papier ksero A4 80 g, ryza 500 ark.'
+  line_items.1.description: model='Usługa noclegowa – pokój 1- os.'  gt='Usługa noclegowa – pokój 1-os.'
+  net_total: model=11314.1  gt=15805.7
+inv_026.pdf | qwen3:8b | 35.2s | tokeny in/out: 766/480
+zgodne pola: 33/33
+inv_027.pdf | qwen3:8b | 22.8s | tokeny in/out: 824/296
+zgodne pola: 19/19
+inv_028.pdf | qwen3:8b | 40.5s | tokeny in/out: 839/549
+zgodne pola: 38/40
+  buyer.tax_id: model=None  gt='3300119089'
+  seller.tax_id: model='3300119089'  gt='3641356152'
+inv_029.pdf | qwen3:8b | 48.9s | tokeny in/out: 874/669
+zgodne pola: 47/47
+inv_031.pdf | qwen3:8b | 28.9s | tokeny in/out: 866/380
+zgodne pola: 26/26
+inv_034.pdf | qwen3:8b | 66.4s | tokeny in/out: 1264/870
+zgodne pola: 61/61
+inv_037.pdf | qwen3:8b | 22.5s | tokeny in/out: 644/293
+zgodne pola: 19/19
+inv_038.pdf | qwen3:8b | 35.7s | tokeny in/out: 955/470
+zgodne pola: 32/33
+  line_items.0.description: model='Papier ksero A4 80 g, ryza'  gt='Papier ksero A4 80 g, ryza 500 ark.'
