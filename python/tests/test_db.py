@@ -1,4 +1,5 @@
 import json
+import uuid
 from pathlib import Path
 
 import pytest
@@ -23,7 +24,10 @@ def session():
 
 
 def load(name: str) -> dict:
-    return validate((DATASET / "ground_truth" / "dev" / f"{name}.json").read_text(encoding="utf-8"))
+    """Poprawna faktura z unikalnym numerem: test nie może trafić na duplikat z prawdziwych danych."""
+    data = json.loads((DATASET / "ground_truth" / "dev" / f"{name}.json").read_text(encoding="utf-8"))
+    data["document_number"] = f"TEST/{uuid.uuid4()}"
+    return validate(json.dumps(data))
 
 
 def test_save_invoice_with_items(session):
