@@ -114,7 +114,8 @@
         208
       ],
       "id": "563748cc-b188-4fe6-a9ed-a16e0da88ae7",
-      "name": "Ollama"
+      "name": "Ollama",
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -152,7 +153,8 @@
           "id": "0ee9ZvVknLtNnb3V",
           "name": "Postgres account"
         }
-      }
+      },
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -367,7 +369,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "4a745454-3044-4009-9cef-ef878bd0404b",
+  "versionId": "b987299b-7a04-406a-a760-4ddbdef9938d",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "ecc95ed20713fc5c727d7af0a4b4aa12b15f77ee424f7442e3984fe36261e698"
