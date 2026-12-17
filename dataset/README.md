@@ -18,7 +18,6 @@ dataset/
 ├── ground_truth/
 │   ├── dev/            # inv_XXX.json, ta sama nazwa co PDF
 │   └── holdout/
-├── source/html/        # źródłowe HTML, z których wyrenderowano PDF-y
 ├── manifest.csv        # metadane i oczekiwany wynik dla każdego pliku
 └── README.md
 ```
