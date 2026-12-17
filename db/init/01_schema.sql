@@ -12,9 +12,9 @@ CREATE TABLE invoices (
     seller_tax_id     TEXT,
     buyer_name        TEXT,
     buyer_tax_id      TEXT,
-    net_total         NUMERIC(12,2),
-    vat_total         NUMERIC(12,2),
-    gross_total       NUMERIC(12,2),
+    net_total         NUMERIC,
+    vat_total         NUMERIC,
+    gross_total       NUMERIC,
     raw_text          TEXT,
     llm_output        JSONB,
     llm_duration_ms   INTEGER,
@@ -30,12 +30,12 @@ CREATE TABLE invoice_items (
     invoice_id  INTEGER NOT NULL REFERENCES invoices(id) ON DELETE CASCADE,
     position    INTEGER NOT NULL,
     description TEXT,
-    quantity    NUMERIC(12,3),
-    unit_net    NUMERIC(12,2),
-    vat_rate    NUMERIC(5,2),
-    line_net    NUMERIC(12,2),
-    line_vat    NUMERIC(12,2),
-    line_gross  NUMERIC(12,2)
+    quantity    NUMERIC,
+    unit_net    NUMERIC,
+    vat_rate    NUMERIC,
+    line_net    NUMERIC,
+    line_vat    NUMERIC,
+    line_gross  NUMERIC
 );
 
 CREATE TABLE validation_results (

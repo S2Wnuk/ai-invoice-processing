@@ -71,4 +71,27 @@ Rzeczywisty czas zostanie zmierzony w porównaniu końcowym.
 **Obserwacja:** przy fakturze bez NIP sprzedawcy (`inv_018`) model zmyślił NIP mimo zakazu w prompcie,
 w jednym wariancie przepisując NIP nabywcy. Wniosek: walidacja musi sprawdzać m.in. NIP sprzedawcy ≠ NIP nabywcy.
 
-**Do ustalenia:** czy n8n uzyska porównywalny tekst (node Extract From File).
+**n8n:** zob. sekcja 4.
+
+## 4. Pipeline n8n
+
+- **Ekstrakcja z PDF:** wbudowany node Extract From File. Daje płaski tekst bez układu kolumn
+  (jak pypdf zwykły z sekcji 3). Zostawiony świadomie: n8n porównujemy w wersji „bez kodu”,
+  a różnica w dokładności wynika z ekstraktora, nie z modelu. Przykład: `inv_021` – model przesunął
+  kolumny w pozycjach, walidacja zwróciła `needs_review` (7 błędów).
+- **Walidacja:** node Code (JavaScript) z regułami z `shared/validation-spec.md`. n8n nie ma
+  gotowych node'ów do takich reguł, więc nawet w low-code ta część to kod.
+- **Jedna faktura naraz:** Loop Over Items (batch 1). Ollama i tak obsługuje jedno zapytanie
+  naraz, a pętla pozwala zmierzyć czas każdej faktury osobno.
+- **Pomiar czasu:** `total_duration_ms` = od ekstrakcji tekstu do końca walidacji (bez odczytu
+  pliku i zapisu do bazy); `llm_duration_ms` = czas podany przez Ollamę. Python mierzy te same odcinki.
+- **Zapis do bazy:** jedno zapytanie SQL (CTE) = jedna transakcja: faktura, pozycje, błędy
+  i sprawdzenie duplikatu. Dane przekazane jako jeden parametr JSON, bez sklejania SQL.
+- **Błąd z pierwszego pełnego przebiegu:** przy `inv_010` model wpisał kwoty w kolumnę `vat_rate`
+  (np. 10091). Walidacja dała `needs_review`, ale zapis padł na `NUMERIC(5,2)` i zatrzymał całą partię.
+  Poprawki: (1) kolumny liczbowe w bazie bez limitu (`NUMERIC`) – baza przechowuje to, co odczytano,
+  o poprawności decyduje walidacja; (2) błąd jednej faktury nie zatrzymuje partii
+  (n8n: On Error → Continue w Ollama i Save; Python: obsługa wyjątku osobno dla każdego pliku).
+- **Powiadomienie:** node Summary podsumowuje przebieg (liczba faktur w każdym statusie i lista
+  do sprawdzenia), widoczne w historii wykonań. Wysyłka na Slack/e-mail to jeden dodatkowy node –
+  pominięta, bo nic nie wnosi do porównania.

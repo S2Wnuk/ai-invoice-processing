@@ -26,6 +26,9 @@ Obie implementacje (n8n i Python) stosują te same kroki, reguły, kody i tolera
 ## 3. Walidacja biznesowa
 Tolerancja: **0,01** dla wartości pozycji, **0,02** dla sum faktury (zaokrąglenia).
 
+Brak wartości (`null`) w regule arytmetycznej = reguła nie przechodzi i zgłasza swój błąd.
+Brakująca kwota nie może przepuścić faktury jako `valid`.
+
 ### Dane dokumentu
 | Kod | Waga | Warunek |
 |---|---|---|
