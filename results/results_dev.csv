@@ -1,0 +1,51 @@
+pipeline,file,layout,case_type,expected_status,status,status_ok,defect,defect_detected,defect_code_match,false_alarm,fields_correct,fields_total,llm_ms,total_ms,prompt_tokens,completion_tokens,codes,wrong_fields
+n8n,inv_001,B,valid,valid,valid,True,,,,False,47,47,71883,72031,926,671,,
+n8n,inv_003,B,valid,valid,valid,True,,,,False,68,68,89405,89555,1084,943,,
+n8n,inv_004,B,valid,valid,valid,True,,,,False,75,75,98781,98956,1141,1021,,
+n8n,inv_005,C,valid,valid,valid,True,,,,False,33,33,51157,51341,746,500,,
+n8n,inv_006,C,valid,valid,valid,True,,,,False,33,33,48488,48612,712,471,,
+n8n,inv_009,C,valid,valid,valid,True,,,,False,26,26,41285,41390,681,395,,
+n8n,inv_010,C,valid,valid,needs_review,False,,,,True,73,96,147490,147787,1173,1380,LINE_GROSS_WRONG LINE_NET_NE_QTY_X_PRICE LINE_VAT_WRONG UNSUPPORTED_VAT_RATE VAT_TOTAL_WRONG,line_items[0].vat_rate line_items[0].line_vat line_items[1].vat_rate line_items[2].quantity line_items[2].vat_rate line_items[3].vat_rate line_items[3].line_vat line_items[4].vat_rate line_items[4].line_vat line_items[5].vat_rate line_items[5].line_vat line_items[6].vat_rate line_items[6].line_vat line_items[7].vat_rate line_items[7].line_vat line_items[8].vat_rate line_items[8].line_vat line_items[9].vat_rate line_items[9].line_vat line_items[10].vat_rate line_items[10].line_vat line_items[11].vat_rate line_items[11].line_vat
+n8n,inv_011,B,error,needs_review,needs_review,True,LINES_SUM_NE_TOTALS,True,True,,47,47,71852,72088,957,701,LINES_SUM_NE_TOTALS VAT_TOTAL_WRONG,
+n8n,inv_012,A,valid,valid,valid,True,,,,False,33,33,47653,47774,922,489,,
+n8n,inv_014,C,valid,valid,valid,True,,,,False,54,54,71465,71550,875,757,,
+n8n,inv_015,B,valid,valid,needs_review,False,,,,True,46,47,66044,66169,941,678,LINE_NET_NE_QTY_X_PRICE,line_items[3].quantity
+n8n,inv_017,B,valid,valid,valid,True,,,,False,47,47,69178,69305,950,691,,
+n8n,inv_018,A,error,needs_review,needs_review,True,SELLER_TAX_ID_MISSING,True,False,,32,33,51023,51200,905,496,SELLER_EQUALS_BUYER,seller.tax_id
+n8n,inv_019,B,valid,valid,valid,True,,,,False,33,33,49973,50109,830,496,,
+n8n,inv_021,A,valid,valid,needs_review,False,,,,True,28,40,61035,61220,1022,609,LINES_SUM_NE_TOTALS LINE_GROSS_WRONG LINE_NET_NE_QTY_X_PRICE LINE_VAT_WRONG VAT_TOTAL_WRONG,net_total vat_total gross_total line_items[0].quantity line_items[1].description line_items[1].quantity line_items[1].unit_net line_items[2].quantity line_items[2].unit_net line_items[2].line_net line_items[2].line_vat line_items[2].line_gross
+n8n,inv_022,A,valid,valid,valid,True,,,,False,40,40,59720,59831,1003,598,,
+n8n,inv_025,A,valid,valid,needs_review,False,,,,True,47,54,79210,79376,1122,782,LINES_SUM_NE_TOTALS LINE_GROSS_WRONG LINE_NET_NE_QTY_X_PRICE LINE_VAT_WRONG VAT_TOTAL_WRONG,line_items[0].quantity line_items[0].unit_net line_items[5].description line_items[5].quantity line_items[5].unit_net line_items[5].line_net line_items[5].line_vat
+n8n,inv_026,C,error,needs_review,needs_review,True,BUYER_TAX_ID_FORMAT,True,True,,33,33,48254,48440,729,480,BUYER_TAX_ID_FORMAT,
+n8n,inv_027,A,valid,valid,valid,True,,,,False,19,19,30624,30713,785,296,,
+n8n,inv_028,B,error,needs_review,needs_review,True,DUE_DATE_MISSING,True,True,,40,40,55935,56048,834,562,DUE_DATE_MISSING,
+n8n,inv_029,C,error,needs_review,needs_review,True,GROSS_NE_NET_PLUS_VAT,True,True,,45,47,65882,65978,830,669,GROSS_NE_NET_PLUS_VAT LINES_SUM_NE_TOTALS LINE_GROSS_WRONG LINE_NET_NE_QTY_X_PRICE UNSUPPORTED_VAT_RATE,line_items[3].vat_rate line_items[3].line_net
+n8n,inv_031,A,valid,valid,valid,True,,,,False,26,26,38279,38374,816,377,,
+n8n,inv_034,A,valid,valid,valid,True,,,,False,61,61,89665,89851,1160,870,,
+n8n,inv_037,C,valid,valid,valid,True,,,,False,19,19,28198,28415,624,293,,
+n8n,inv_038,A,error,needs_review,needs_review,True,DOCUMENT_NUMBER_MISSING,True,True,,26,33,58991,1586794,894,482,DOCUMENT_NUMBER_MISSING LINES_SUM_NE_TOTALS LINE_GROSS_WRONG LINE_NET_NE_QTY_X_PRICE LINE_VAT_WRONG VAT_TOTAL_WRONG,line_items[0].quantity line_items[0].unit_net line_items[2].description line_items[2].quantity line_items[2].unit_net line_items[2].line_net line_items[2].line_vat
+python,inv_001,B,valid,valid,valid,True,,,,False,47,47,64443,64541,1128,669,,
+python,inv_003,B,valid,valid,valid,True,,,,False,68,68,93302,93378,1300,940,,
+python,inv_004,B,valid,valid,valid,True,,,,False,75,75,102071,102152,1359,1019,,
+python,inv_005,C,valid,valid,valid,True,,,,False,33,33,48153,48192,981,500,,
+python,inv_006,C,valid,valid,valid,True,,,,False,33,33,47816,47867,948,472,,
+python,inv_009,C,valid,valid,valid,True,,,,False,26,26,38917,38959,912,395,,
+python,inv_010,C,valid,valid,valid,True,,,,False,96,96,135909,135968,1455,1315,,
+python,inv_011,B,error,needs_review,needs_review,True,LINES_SUM_NE_TOTALS,True,True,,47,47,67926,67997,1161,696,LINES_SUM_NE_TOTALS VAT_TOTAL_WRONG,
+python,inv_012,A,valid,valid,valid,True,,,,False,32,33,47674,47763,1114,483,,line_items[0].description
+python,inv_014,C,valid,valid,valid,True,,,,False,54,54,74725,74778,1133,757,,
+python,inv_015,B,valid,valid,valid,True,,,,False,47,47,68243,68365,1144,680,,
+python,inv_017,B,valid,valid,valid,True,,,,False,47,47,67661,67730,1152,690,,
+python,inv_018,A,error,needs_review,needs_review,True,SELLER_TAX_ID_MISSING,True,False,,32,33,48972,49062,1104,496,SELLER_EQUALS_BUYER,seller.tax_id
+python,inv_019,B,valid,valid,valid,True,,,,False,33,33,48098,48160,1032,494,,
+python,inv_021,A,valid,valid,valid,True,,,,False,40,40,54819,54913,1228,593,,
+python,inv_022,A,valid,valid,valid,True,,,,False,40,40,61134,61227,1195,593,,
+python,inv_025,A,valid,valid,valid,True,,,,False,53,54,76730,76830,1339,758,,line_items[3].description
+python,inv_026,C,error,needs_review,needs_review,True,BUYER_TAX_ID_FORMAT,True,True,,33,33,47424,47472,967,480,BUYER_TAX_ID_FORMAT,
+python,inv_027,A,valid,valid,valid,True,,,,False,19,19,30868,30947,968,296,,
+python,inv_028,B,error,needs_review,needs_review,True,DUE_DATE_MISSING,True,True,,40,40,54988,55052,1039,559,DUE_DATE_MISSING,
+python,inv_029,C,error,needs_review,needs_review,True,GROSS_NE_NET_PLUS_VAT,True,True,,47,47,65045,65101,1064,669,GROSS_NE_NET_PLUS_VAT,
+python,inv_031,A,valid,valid,valid,True,,,,False,26,26,37404,37478,1005,377,,
+python,inv_034,A,valid,valid,valid,True,,,,False,61,61,86431,86539,1381,864,,
+python,inv_037,C,valid,valid,valid,True,,,,False,19,19,29482,29531,846,293,,
+python,inv_038,A,error,needs_review,needs_review,True,DOCUMENT_NUMBER_MISSING,True,True,,33,33,47274,47360,1091,478,DOCUMENT_NUMBER_MISSING,
